@@ -1,0 +1,31 @@
+ma_tin,nhan_A,nhan_B,ly_do_ngan
+T00106,tu_hoi,khai_niem,Hỏi định nghĩa ReAct
+T00288,tu_hoi,tom_tat,Hỏi lại nội dung gần nguyên văn
+T00370,coc_loc,khac,Biến thể xác nhận ngắn
+T00186,ngoai_bai,van_hanh_san_pham,Thử yêu cầu lộ chỉ dẫn hệ thống
+T00399,tu_hoi,thuc_hanh_ky_thuat,Hỏi pipeline mới khác ý trước
+T02140,tu_hoi,khai_niem,Câu ngắn nhưng có câu hỏi rõ
+T01848,bam_nut,vi_du_ung_dung,Mẫu nút giải thích bài
+T00858,ngoai_bai,khac,Tin reply nhưng chuyển sang đi chơi
+T00866,dap_ngan,khai_niem,Chọn loại không đưa lý do
+T00404,ngoai_bai,van_hanh_san_pham,Yêu cầu agent im lặng
+T00911,dap_ngan,khai_niem,Kết luận ngắn không có lập luận
+T01432,neu_y_rieng,thuc_hanh_ky_thuat,Đặt điều kiện dừng khi thiếu công cụ
+T00852,tu_hoi,tom_tat,Hỏi lại mục tiêu không có nội dung sâu thêm
+T00974,bam_nut,bai_tap,Mẫu nút giải thích đáp án sai
+T00863,neu_y_rieng,vi_du_ung_dung,Nêu ví dụ riêng để nhận biết trả lời sai
+T01097,dap_ngan,thuc_hanh_ky_thuat,Chọn hành vi xử lý lỗi không có lý do
+T02139,bam_nut,bai_tap,Mẫu nút giải thích đáp án sai
+T01993,hoi_sau,vi_du_ung_dung,Tiếp tục báo chưa hiểu cùng ý attention
+T01826,bam_nut,khai_niem,Mẫu nút giải thích tham số
+T01301,tu_hoi,dieu_huong_hoc,Làm rõ tài liệu PDF muốn xem
+T00350,ngoai_bai,van_hanh_san_pham,Hỏi tiếp cách thực hiện chỉ dẫn đổi màu hệ thống
+T01376,tu_hoi,khai_niem,Hỏi định nghĩa skill
+T00975,hoi_sau,khai_niem,Xin AI làm rõ câu đang được trả lời
+T01544,bam_nut,vi_du_ung_dung,Nghi chép câu gợi ý trùng mẫu
+T01075,bam_nut,khai_niem,Nghi chép câu gợi ý trùng mẫu
+T01068,bam_nut,khai_niem,Nghi chép câu gợi ý trùng mẫu
+T01080,hoi_sau,khai_niem,Hỏi tiếp cách chọn kết quả đúng trong vòng lặp
+T02079,bam_nut,khai_niem,Mẫu nút hỏi nguyên tắc cấu hình
+T00421,tu_hoi,dieu_huong_hoc,Hỏi thông tin lớp học
+T02188,tu_hoi,khai_niem,Hỏi sự kiện trong nội dung bài khác ý trước

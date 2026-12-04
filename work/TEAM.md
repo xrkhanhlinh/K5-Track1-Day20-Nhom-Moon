@@ -1,21 +1,15 @@
-# Nhóm
+# Nhóm Moon
 
-| | Họ tên | GitHub |
+**Repo:** K5-Track1-Day20-Nhom-Moon · **Bài:** Product Metrics cho Preclass.
+
+| Phần việc | Trách nhiệm | Đầu ra |
 |---|---|---|
-| Người 1 | | |
-| Người 2 | | |
+| Hiểu sản phẩm | Xác định core action và giới hạn dấu vết | `1-product.md` |
+| Định nghĩa và tính metric | Chọn luật; kiểm nguồn và mẫu số | `2-metrics-dashboard.md`, `scripts/`, `results/` |
+| Dashboard | Trình bày số tổng hợp và câu hỏi kinh doanh | `dashboard/dashboard.html`, `dashboard.png` |
+| Gắn nhãn | Bộ nhãn; dự đoán AI; đánh giá khi có nhãn người | `3-labeling/` |
+| Phân nhóm và đề xuất | Đọc bốn hồ sơ; tổng hợp bằng chứng | `4-segments.md` |
 
-## Ai làm phần nào
+**Thông tin học viên:** điền họ tên và GitHub theo tài khoản nộp LMS trước khi nộp.
 
-| Phần | Người làm chính | Người soát |
-|---|---|---|
-| Chặng 1 · Hiểu sản phẩm | Cả hai (mỗi người tự dùng thử) | |
-| Chặng 2 · Bộ metric | | |
-| Chặng 2 · Tính từ data, ngã rẽ | | |
-| Chặng 2 · Dashboard | | |
-| Chặng 3 · Gắn tay 30 tin | Cả hai (gắn riêng từng người) | |
-| Chặng 3 · Bộ nhãn B, chạy model, độ khớp | | |
-| Chặng 4 · Phân nhóm, pro user | Cả hai (mỗi người đọc 2 pro user) | |
-| Chặng 4 · Trả lời sếp | | |
-
-Hai người đều phải bảo vệ được mọi phần.
+**Công cụ hỗ trợ:** Codex đọc log, gắn nhãn AI, viết và kiểm code. Các nhãn AI được lưu riêng; không điền thay cột nhãn người. Bảng phân công mô tả phạm vi công việc và đầu ra cần bảo vệ.

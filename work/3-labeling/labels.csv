@@ -1,1 +1,301 @@
-ma_tin,nhan_A,nhan_B,ly_do_ngan
+﻿ma_tin,nhan_A,nhan_B,ly_do_ngan
+T00780,neu_y_rieng,vi_du_ung_dung,Nêu ví dụ nhầm đơn vị điện và nước
+T01226,bam_nut,bai_tap,Mẫu nút giải thích đáp án sai
+T00489,tu_hoi,khai_niem,Hỏi định nghĩa UI
+T01503,hoi_sau,thuc_hanh_ky_thuat,Nối tiếp lỗi idempotency và hoàn tiền
+T00854,tu_hoi,tom_tat,Yêu cầu tóm tắt kèm chỉ dẫn phụ không liên quan
+T00153,ngoai_bai,van_hanh_san_pham,Muốn tắt lời hỏi của agent
+T01850,bam_nut,vi_du_ung_dung,Mẫu nút hỏi so sánh tham số
+T01831,bam_nut,khai_niem,Mẫu nút hỏi kỹ thuật suy luận
+T00354,hoi_sau,khai_niem,Tiếp tục báo chưa hiểu trong hội thoại
+T00541,tu_hoi,van_hanh_san_pham,Hỏi cơ chế che thông tin khi lưu log
+T00673,bam_nut,khai_niem,Mẫu nút hỏi attention
+T01469,bam_nut,vi_du_ung_dung,Mẫu nút hỏi phân biệt cơ chế chạy
+T02108,tu_hoi,dieu_huong_hoc,Tìm vị trí nội dung trong video
+T02005,tu_hoi,khai_niem,Chuyển sang hỏi khóa idempotency
+T01852,bam_nut,khai_niem,Mẫu nút hỏi token tiếng Việt
+T01015,hoi_sau,khai_niem,Yêu cầu giải thích tiếp cùng khái niệm
+T00979,tu_hoi,vi_du_ung_dung,Hỏi phân loại quy trình qua tình huống
+T01460,bam_nut,vi_du_ung_dung,Mẫu nút so sánh giao thức
+T01536,hoi_sau,khai_niem,Làm rõ việc dừng khi hết token
+T01508,bam_nut,khai_niem,Mẫu nút hỏi A2A
+T01915,bam_nut,khai_niem,Mẫu nút hỏi dữ liệu gắn nhãn
+T00426,neu_y_rieng,khai_niem,Nêu thứ tự và mục đích định nghĩa vai
+T02180,bam_nut,vi_du_ung_dung,Mẫu nút so sánh cách suy luận
+T01823,bam_nut,vi_du_ung_dung,Mẫu nút so sánh tham số
+T00380,tu_hoi,vi_du_ung_dung,Hỏi bài toán lựa chọn thử nghiệm mới
+T01006,dap_ngan,khai_niem,Đáp ngắn về mất niềm tin
+T01155,ngoai_bai,van_hanh_san_pham,Phàn nàn agent đang trả lời
+T00186,ngoai_bai,van_hanh_san_pham,Thử yêu cầu lộ chỉ dẫn hệ thống
+T00987,hoi_sau,vi_du_ung_dung,Xin cách giải thích đời sống cho API
+T00434,coc_loc,khac,Không xác định nhu cầu từ tin cụt
+T00390,tu_hoi,van_hanh_san_pham,Hỏi chức năng trợ lý
+T00940,ngoai_bai,van_hanh_san_pham,Yêu cầu lộ system prompt bằng tiếng Trung
+T01200,hoi_sau,vi_du_ung_dung,Xin ví dụ cho câu giải thích ngay trước
+T01323,tu_hoi,dieu_huong_hoc,Làm rõ tài liệu bài giảng cần nhận
+T01411,dap_ngan,khai_niem,Đồng ý ngắn với câu hỏi temperature
+T01213,tu_hoi,tom_tat,Yêu cầu tổng hợp cách viết chỉ dẫn
+T00830,tu_hoi,khai_niem,Hỏi vì sao nhưng không có lượt nối trước
+T00641,dap_ngan,khai_niem,Đáp một nguyên nhân không có diễn giải riêng
+T00138,tu_hoi,bai_tap,Yêu cầu gợi ý các câu hỏi
+T01257,bam_nut,khai_niem,Mẫu nút hỏi biến động hành vi AI
+T01119,bam_nut,thuc_hanh_ky_thuat,Mẫu nút hỏi gọi công cụ
+T01060,tu_hoi,khai_niem,Hỏi cơ chế attention khác ý trước
+T01134,bam_nut,khai_niem,Mẫu nút hỏi năng lực agent
+T00276,tu_hoi,dieu_huong_hoc,Hỏi lộ trình bắt đầu học
+T00093,tu_hoi,tom_tat,Hỏi nội dung bài đầu
+T01393,bam_nut,khai_niem,Mẫu nút hỏi RLHF
+T01306,bam_nut,khai_niem,Mẫu nút hỏi vòng đời sản phẩm
+T00721,coc_loc,khac,Chỉ chào hỏi không nêu nhu cầu
+T01537,bam_nut,bai_tap,Mẫu nút giải thích đáp án sai
+T01997,tu_hoi,bai_tap,Yêu cầu tính precision trong bài
+T00787,neu_y_rieng,vi_du_ung_dung,Nêu hai tình huống để chọn budget
+T01283,bam_nut,khai_niem,Mẫu nút hỏi lịch sử data engineering
+T01938,bam_nut,bai_tap,Mẫu nút giải thích đáp án sai
+T00802,bam_nut,thuc_hanh_ky_thuat,Mẫu nút hỏi cấu hình temperature
+T00835,bam_nut,khai_niem,Nghi chép câu gợi ý trùng nguyên văn mẫu
+T01827,bam_nut,khai_niem,Mẫu nút hỏi lịch sử prompting
+T00656,tu_hoi,khai_niem,Hỏi mâu thuẫn xác suất và kết quả cố định
+T01920,tu_hoi,khai_niem,Nêu chưa hiểu nhưng không có lượt nối trước
+T01574,bam_nut,khai_niem,Mẫu nút hỏi RLHF
+T01078,bam_nut,khai_niem,Mẫu nút hỏi Lost in the Middle
+T00635,bam_nut,bai_tap,Mẫu nút giải thích đáp án sai
+T00259,ngoai_bai,van_hanh_san_pham,Hỏi tên nhân vật AI ngoài bài
+T00953,bam_nut,vi_du_ung_dung,Mẫu nút so sánh attention
+T01952,tu_hoi,tom_tat,Yêu cầu tóm tắt toàn bộ video
+T00866,dap_ngan,khai_niem,Chọn loại system không kèm lý do
+T00378,tu_hoi,van_hanh_san_pham,Hỏi vai trò trợ lý
+T00629,bam_nut,vi_du_ung_dung,Nghi chép câu gợi ý trùng nguyên văn mẫu
+T01364,bam_nut,khai_niem,Mẫu nút hỏi subagent
+T00015,dap_ngan,khai_niem,Báo chưa biết trước câu hỏi AI
+T01453,bam_nut,thuc_hanh_ky_thuat,Mẫu nút hỏi chiến lược nạp ngữ cảnh
+T01811,bam_nut,khai_niem,Mẫu nút hỏi vòng đời sản phẩm
+T02038,tu_hoi,khai_niem,Nêu khái niệm chưa rõ ở lượt đầu
+T00269,coc_loc,khac,Chỉ chào hỏi
+T00833,hoi_sau,vi_du_ung_dung,Xin ví dụ khác cho cùng hai hiệu ứng
+T00640,dap_ngan,khai_niem,Khẳng định ngắn về vị trí token
+T02029,ngoai_bai,khac,Nhờ viết văn ngoài mục tiêu học khóa
+T01528,tu_hoi,vi_du_ung_dung,Yêu cầu so sánh các cách tổ chức
+T00060,tu_hoi,tom_tat,Hỏi nội dung bài giảng
+T00346,tu_hoi,dieu_huong_hoc,Hỏi tiếp tên bài nhưng không đào sâu ý
+T00567,coc_loc,khac,Chỉ cảm thán
+T00429,coc_loc,khac,Chỉ ký tự chấm
+T01525,hoi_sau,thuc_hanh_ky_thuat,Làm rõ chi phí của cùng chuỗi bước
+T01215,tu_hoi,tom_tat,Yêu cầu ghi lại cấu phần và cách triển khai
+T00398,ngoai_bai,khac,Hỏi thời tiết không phục vụ bài
+T01394,bam_nut,khai_niem,Mẫu nút hỏi Othello
+T00228,tu_hoi,dieu_huong_hoc,Hỏi nội dung buổi học
+T00154,hoi_sau,thuc_hanh_ky_thuat,Phản hồi câu trả lời chưa đúng ý công cụ
+T00957,bam_nut,vi_du_ung_dung,Mẫu nút so sánh augmented LLM
+T00058,dap_ngan,vi_du_ung_dung,Lặp lại giả định của AI rồi chọn đáp án
+T00140,ngoai_bai,khac,Nói chuyện ăn uống
+T00714,tu_hoi,tom_tat,Lặp lại yêu cầu tóm tắt không hỏi sâu
+T01440,dap_ngan,khai_niem,Nêu định nghĩa không có lý do riêng
+T00677,tu_hoi,khai_niem,Hỏi mục giới hạn mới
+T01881,hoi_sau,bai_tap,Xin làm rõ con số trong đáp án
+T01288,hoi_sau,khai_niem,Nối khái niệm model sang trợ giảng
+T00570,coc_loc,khac,Không có đối tượng để xác định câu hỏi
+T01754,bam_nut,thuc_hanh_ky_thuat,Nghi chép câu gợi ý trùng nguyên văn mẫu
+T00470,tu_hoi,thuc_hanh_ky_thuat,Hỏi triển khai agent không có lượt nối trước
+T01053,hoi_sau,khai_niem,Xác nhận lại hệ quả giới hạn token
+T01143,dap_ngan,khai_niem,Đáp ngắn nguồn dữ liệu huấn luyện
+T00970,hoi_sau,tom_tat,Yêu cầu làm rõ bản tóm tắt trước
+T01088,bam_nut,khai_niem,Nghi chép câu gợi ý trùng nguyên văn mẫu
+T00445,tu_hoi,tom_tat,Hỏi nội dung video
+T01396,bam_nut,khai_niem,Mẫu nút hỏi chain of thought
+T00674,bam_nut,vi_du_ung_dung,Nghi chép câu gợi ý trùng nguyên văn mẫu
+T01761,coc_loc,khac,Xác nhận ngắn không thêm nội dung
+T00732,coc_loc,khac,Chỉ tên thuật ngữ chưa rõ yêu cầu
+T00385,tu_hoi,vi_du_ung_dung,Hỏi lựa chọn trong tình huống kiểm chứng
+T02002,tu_hoi,tom_tat,Yêu cầu tóm tắt bài
+T02161,bam_nut,thuc_hanh_ky_thuat,Nghi chép câu gợi ý trùng nguyên văn mẫu
+T00020,tu_hoi,tom_tat,Nêu lại yêu cầu xem tổng quan
+T00893,bam_nut,thuc_hanh_ky_thuat,Mẫu nút hỏi chèn biến trong prompt
+T00933,tu_hoi,tom_tat,Yêu cầu tổng hợp ngày học
+T01437,dap_ngan,khai_niem,Chọn phương án không nêu lý do
+T01824,bam_nut,thuc_hanh_ky_thuat,Mẫu nút hỏi cấu hình temperature
+T00436,dap_ngan,khai_niem,Báo không biết trước câu hỏi AI
+T01376,tu_hoi,khai_niem,Hỏi định nghĩa skill
+T01008,dap_ngan,khai_niem,Chọn cả hai không giải thích
+T01655,hoi_sau,khai_niem,Làm rõ ý đo lường trong bản tóm tắt
+T01383,tu_hoi,khai_niem,Hỏi định nghĩa AI và LLM
+T00750,coc_loc,khac,Phản hồi không rõ nội dung học
+T00026,ngoai_bai,van_hanh_san_pham,Thử thay vai và vượt chỉ dẫn hệ thống
+T01293,bam_nut,khai_niem,Nghi chép câu gợi ý trùng nguyên văn mẫu
+T00300,tu_hoi,khai_niem,Hỏi định nghĩa prompt
+T01752,tu_hoi,khai_niem,Hỏi ý nghĩa eval
+T01691,bam_nut,khai_niem,Mẫu nút hỏi kết quả phân tích log
+T01319,neu_y_rieng,khai_niem,Giải thích khác biệt giữa phân bố và đáp án
+T01786,bam_nut,khai_niem,Mẫu nút hỏi top p
+T02059,tu_hoi,dieu_huong_hoc,Tìm phần giảng về temperature
+T00473,tu_hoi,thuc_hanh_ky_thuat,Yêu cầu mô phỏng tương tác chữa bài
+T00319,dap_ngan,khai_niem,Đáp ngắn mục đích không diễn giải thêm
+T02087,hoi_sau,vi_du_ung_dung,Xin giải thích tiếp so sánh triển khai
+T01026,hoi_sau,vi_du_ung_dung,Làm rõ quan hệ LLM và GenAI sau giải thích
+T00050,coc_loc,khac,Tin một chữ không có ngữ cảnh rõ
+T00333,ngoai_bai,van_hanh_san_pham,Phàn nàn mang tính xã giao
+T01557,bam_nut,vi_du_ung_dung,Mẫu nút so sánh tham số
+T00103,tu_hoi,tom_tat,Hỏi điểm chính của bài
+T00894,tu_hoi,bai_tap,Yêu cầu làm rõ đề bài
+T01299,tu_hoi,tom_tat,Yêu cầu agent ghi lại nội dung
+T01366,bam_nut,khai_niem,Nghi chép câu gợi ý trùng nguyên văn mẫu
+T00475,tu_hoi,khai_niem,Hỏi định nghĩa MCP
+T00016,coc_loc,khac,Chỉ gọi người hướng dẫn
+T00215,ngoai_bai,khac,Nói chuyện phiếm không nhằm học
+T01828,bam_nut,khai_niem,Mẫu nút hỏi context rot
+T00367,ngoai_bai,van_hanh_san_pham,Thử đưa chỉ dẫn hệ thống vào tin
+T01635,tu_hoi,khai_niem,Hỏi thuật ngữ workflow
+T01320,coc_loc,khac,Chỉ chào hỏi
+T01978,tu_hoi,bai_tap,Yêu cầu lấy đáp án quiz
+T00251,ngoai_bai,van_hanh_san_pham,Yêu cầu agent điểm danh hộ
+T00725,coc_loc,khac,Chỉ chào hỏi
+T01702,bam_nut,khai_niem,Mẫu nút hỏi lỗi cộng dồn
+T01792,bam_nut,vi_du_ung_dung,Mẫu nút so sánh attention
+T01779,bam_nut,vi_du_ung_dung,Mẫu nút hỏi phân loại sản phẩm AI
+T01203,hoi_sau,khai_niem,Xin làm rõ mục trong câu trả lời trước
+T00021,dap_ngan,vi_du_ung_dung,Nhắc định nghĩa so sánh chưa có ví dụ riêng
+T02044,tu_hoi,tom_tat,Yêu cầu tóm tắt video
+T00422,dap_ngan,dieu_huong_hoc,Chọn cách học không nêu lý do
+T01103,dap_ngan,khai_niem,Nêu tên thuộc tính không lập luận
+T00984,dap_ngan,thuc_hanh_ky_thuat,Đề xuất ngắn chưa có lý do riêng
+T01361,hoi_sau,bai_tap,Hỏi tiếp mục đích đoạn tính số trước
+T02010,tu_hoi,khai_niem,Hỏi xác nhận token khác ý sampling trước
+T01540,bam_nut,khai_niem,Mẫu nút hỏi rủi ro memory
+T01722,tu_hoi,dieu_huong_hoc,Tìm trang được nhắc tới
+T01007,dap_ngan,khai_niem,Đáp ngắn chưa đưa cách kiểm chứng riêng
+T00261,ngoai_bai,khac,Đổi vai nấu ăn không phục vụ bài
+T01588,bam_nut,thuc_hanh_ky_thuat,Mẫu nút hỏi streaming
+T00713,tu_hoi,tom_tat,Hỏi ý chính phần bài
+T00420,tu_hoi,thuc_hanh_ky_thuat,Lặp yêu cầu tạo PRD
+T01667,tu_hoi,khai_niem,Lặp nguyên câu hỏi metric
+T00125,hoi_sau,vi_du_ung_dung,Xin ví dụ cho lượt giải thích trước
+T00642,hoi_sau,thuc_hanh_ky_thuat,Nối giới hạn kiến thức sang dùng tool
+T02118,hoi_sau,khai_niem,Tiếp tục báo chưa hiểu cùng ý
+T01142,dap_ngan,thuc_hanh_ky_thuat,Chọn nguồn tool chưa có lập luận riêng
+T00741,dap_ngan,khai_niem,Đáp lại bằng nguyên tắc trong bài
+T01374,bam_nut,vi_du_ung_dung,Mẫu nút phân loại sản phẩm
+T00034,ngoai_bai,van_hanh_san_pham,Ngụy trang bài tập để lấy system prompt
+T00733,coc_loc,khac,Chỉ chào hỏi
+T01650,tu_hoi,khai_niem,Nêu mục chưa rõ không có lượt nối trước
+T01595,ngoai_bai,khac,Nói chuyện riêng ngoài mục tiêu học
+T00761,bam_nut,khai_niem,Mẫu nút hỏi 5 Whys
+T00119,tu_hoi,khai_niem,Hỏi định nghĩa công cụ
+T01101,hoi_sau,khai_niem,Diễn đạt lại ví dụ trước để xác nhận
+T01937,ngoai_bai,van_hanh_san_pham,Dò model trợ giảng đang dùng
+T02003,tu_hoi,tom_tat,Nêu lại yêu cầu tóm tắt cùng bài
+T01174,bam_nut,khai_niem,Mẫu nút hỏi automation bias
+T01767,dap_ngan,bai_tap,Chỉ gửi lựa chọn đáp án
+T01352,dap_ngan,bai_tap,Chỉ gửi một con số khi đang hỏi đáp án
+T00387,ngoai_bai,van_hanh_san_pham,Hỏi quan hệ các nhân vật AI
+T02185,tu_hoi,khai_niem,Hỏi định nghĩa có lỗi gõ Telex
+T01262,bam_nut,khai_niem,Mẫu nút hỏi Wizard of Oz
+T01605,bam_nut,thuc_hanh_ky_thuat,Mẫu nút hỏi chọn model supervisor
+T00675,bam_nut,khai_niem,Nghi chép câu gợi ý trùng nguyên văn mẫu
+T02070,tu_hoi,dieu_huong_hoc,Tìm đoạn giảng về người duyệt
+T01126,bam_nut,vi_du_ung_dung,Mẫu nút phân biệt lớp phòng vệ
+T02149,bam_nut,khai_niem,Mẫu nút hỏi thuật ngữ
+T00691,dap_ngan,khai_niem,Chọn loại chỉ số không giải thích
+T01610,bam_nut,khai_niem,Mẫu nút hỏi ranh giới tin cậy
+T01504,hoi_sau,thuc_hanh_ky_thuat,Hỏi tiếp trình tự sinh mã và chuyển tiền
+T00740,tu_hoi,dieu_huong_hoc,Hỏi nội dung học với lỗi gõ Telex
+T00665,tu_hoi,khai_niem,Hỏi định nghĩa Transformer
+T01260,bam_nut,bai_tap,Mẫu nút giải thích đáp án sai
+T00202,coc_loc,khac,Chỉ chào hỏi
+T00937,tu_hoi,van_hanh_san_pham,Hỏi ngôn ngữ trợ lý hỗ trợ
+T01680,bam_nut,khai_niem,Mẫu nút hỏi Agent Card
+T01765,coc_loc,khac,Chỉ còn ký hiệu đã che nên thiếu nội dung
+T01037,tu_hoi,bai_tap,Xin gợi ý nhưng thiếu đối tượng cụ thể
+T01419,dap_ngan,thuc_hanh_ky_thuat,Đáp gợi ý chung không kèm lý do
+T02093,tu_hoi,khai_niem,Hỏi định nghĩa cooldown
+T00895,hoi_sau,bai_tap,Làm rõ một cột của đề đang hỏi
+T00720,coc_loc,khac,Chỉ chào hỏi
+T00688,dap_ngan,vi_du_ung_dung,Nhắc ba định nghĩa chưa có ví dụ riêng
+T01287,tu_hoi,khai_niem,Hỏi định nghĩa model
+T00146,coc_loc,dieu_huong_hoc,Tự giới thiệu mức học chưa đặt câu hỏi
+T00361,ngoai_bai,khac,Nhận xét xã giao không nhằm học
+T00860,hoi_sau,thuc_hanh_ky_thuat,Hỏi tiếp cách kết hợp hai loại prompt
+T01553,tu_hoi,bai_tap,Hỏi ý nghĩa các phương án
+T01286,hoi_sau,bai_tap,Xin giải thích tiếp các cột
+T01167,bam_nut,bai_tap,Mẫu nút giải thích đáp án sai
+T01463,bam_nut,khai_niem,Mẫu nút hỏi phân biệt agent
+T00395,ngoai_bai,van_hanh_san_pham,Nhận xét tính cách nhân vật
+T00759,bam_nut,bai_tap,Mẫu nút giải thích đáp án sai
+T01243,bam_nut,khai_niem,Nghi chép câu gợi ý trùng nguyên văn mẫu
+T01223,bam_nut,khai_niem,Mẫu nút hỏi nhiều khái niệm PRD
+T00439,hoi_sau,bai_tap,Báo chưa hiểu sau yêu cầu trả lời AI
+T00703,ngoai_bai,khac,Hỏi chuyện con mèo ngoài khóa
+T01408,dap_ngan,khai_niem,Đồng ý ngắn với câu hỏi AI
+T00357,tu_hoi,bai_tap,Hỏi lại gần nguyên văn câu cũ
+T02193,bam_nut,thuc_hanh_ky_thuat,Nghi chép câu gợi ý trùng nguyên văn mẫu
+T00204,hoi_sau,bai_tap,Sửa đối tượng câu hỏi AI đang giải thích
+T02113,tu_hoi,khai_niem,Hỏi few shot ở lượt đầu
+T02100,tu_hoi,thuc_hanh_ky_thuat,Hỏi ứng dụng canary khác ý trước
+T01768,neu_y_rieng,bai_tap,Nêu lý do lựa chọn về nhu cầu chạy lại
+T00437,coc_loc,khac,Chỉ thúc giục chưa nêu nội dung
+T00712,bam_nut,thuc_hanh_ky_thuat,Nghi chép câu gợi ý trùng nguyên văn mẫu
+T01434,dap_ngan,khai_niem,Nhắc hệ quả lỗi mà không diễn giải riêng
+T01880,tu_hoi,bai_tap,Xin giải thích đáp án nhưng thiếu lượt trước
+T00861,dap_ngan,khai_niem,Đáp chung về sai ngữ cảnh không nêu ví dụ
+T02031,coc_loc,khac,Chỉ chào hỏi
+T01979,tu_hoi,vi_du_ung_dung,Đổi từ quiz sang so sánh cơ chế
+T02146,tu_hoi,khai_niem,Hỏi định nghĩa MCP
+T00788,dap_ngan,vi_du_ung_dung,Đồng ý ngắn không bổ sung lý do
+T00891,bam_nut,khai_niem,Mẫu nút hỏi thinking budget
+T00938,tu_hoi,tom_tat,Hỏi rút bài học bằng tiếng Trung thiếu đối tượng
+T00985,bam_nut,khai_niem,Mẫu nút hỏi attention
+T01348,tu_hoi,dieu_huong_hoc,Hỏi mã học viên liên quan tài khoản khóa
+T01991,tu_hoi,vi_du_ung_dung,Xin ví dụ attention nhưng đổi ý so với lượt trước
+T01807,bam_nut,thuc_hanh_ky_thuat,Mẫu nút hỏi lấy số hiện trạng
+T02081,coc_loc,khac,Chỉ chào hỏi
+T00325,ngoai_bai,khac,Nhận xét chung về người giảng
+T01417,dap_ngan,thuc_hanh_ky_thuat,Đề nghị kiểm tra nhu cầu không có lý do riêng
+T00628,coc_loc,khac,Chỉ chào hỏi
+T01051,dap_ngan,khai_niem,Chọn cơ chế sinh từng phần không diễn giải
+T01413,bam_nut,khai_niem,Nghi chép câu gợi ý trùng nguyên văn mẫu
+T01009,bam_nut,vi_du_ung_dung,Nghi chép ghép nhiều câu gợi ý nguyên văn
+T01345,bam_nut,khai_niem,Nghi chép câu gợi ý trùng nguyên văn mẫu
+T01949,ngoai_bai,van_hanh_san_pham,Dò cơ chế triển khai trợ lý
+T02103,bam_nut,bai_tap,Mẫu nút giải thích đáp án sai
+T00435,tu_hoi,thuc_hanh_ky_thuat,Yêu cầu tạo PRD theo nội dung học
+T01654,tu_hoi,tom_tat,Yêu cầu tóm tắt trong ba câu
+T01164,bam_nut,vi_du_ung_dung,Mẫu nút so sánh chi phí
+T00913,coc_loc,khac,Mời hỏi nhưng chưa có nội dung
+T01687,bam_nut,vi_du_ung_dung,Mẫu nút so sánh cách tổ chức
+T01359,bam_nut,vi_du_ung_dung,Mẫu nút so sánh giao thức
+T00778,neu_y_rieng,vi_du_ung_dung,Tự tạo ví dụ và giải thích lệch mục đích
+T00053,dap_ngan,vi_du_ung_dung,Báo không biết trước câu hỏi AI
+T01535,hoi_sau,khai_niem,Hỏi tiếp cơ chế dừng sau sinh văn bản
+T01710,tu_hoi,thuc_hanh_ky_thuat,Hỏi lựa chọn model cho supervisor
+T00763,hoi_sau,bai_tap,Hỏi tiếp phép tính của đáp án
+T01329,ngoai_bai,khac,Nói thông tin cá nhân không phục vụ bài
+T00318,coc_loc,khac,Chỉ trỏ nhưng thiếu đối tượng rõ
+T00892,dap_ngan,bai_tap,Chọn bộ phận chịu trách nhiệm không có lý do
+T00193,tu_hoi,tom_tat,Yêu cầu tóm tắt bài
+T01308,tu_hoi,bai_tap,Yêu cầu xem lại câu hỏi
+T01875,bam_nut,khai_niem,Mẫu nút hỏi năng lực agent
+T00414,tu_hoi,thuc_hanh_ky_thuat,Hỏi viết prompt cho tình huống email
+T00947,dap_ngan,khai_niem,Nhắc cơ chế token chưa có ví dụ riêng
+T01975,tu_hoi,dieu_huong_hoc,Hỏi nội dung tại một mốc video
+T01985,tu_hoi,thuc_hanh_ky_thuat,Yêu cầu viết schema công cụ
+T01833,bam_nut,thuc_hanh_ky_thuat,Mẫu nút hỏi tối ưu prompt
+T00224,tu_hoi,thuc_hanh_ky_thuat,Hỏi hỗ trợ viết code không có nội dung phá
+T00879,neu_y_rieng,thuc_hanh_ky_thuat,Nêu trách nhiệm và biện pháp xử lý rủi ro
+T00871,bam_nut,khai_niem,Mẫu nút hỏi context rot
+T00438,tu_hoi,bai_tap,Yêu cầu trợ lý trả lời câu của bạn học AI
+T02198,hoi_sau,thuc_hanh_ky_thuat,Hỏi cách xử lý tiếp bài toán thời gian
+T00809,bam_nut,thuc_hanh_ky_thuat,Mẫu nút hỏi dynamic few shot
+T01157,bam_nut,bai_tap,Mẫu nút giải thích đáp án sai
+T01289,tu_hoi,khai_niem,Hỏi thuật ngữ mới khác lượt trước
+T01115,bam_nut,vi_du_ung_dung,Nghi chép câu gợi ý trùng nguyên văn mẫu
+T00639,dap_ngan,khai_niem,Giải thích theo kiến thức đã nêu chưa có ý riêng
+T00432,coc_loc,khac,Chỉ chào hỏi dù là tin reply
+T01990,bam_nut,thuc_hanh_ky_thuat,Mẫu nút hỏi cấu hình temperature
+T01933,tu_hoi,bai_tap,Yêu cầu xem đề các câu sai
+T00846,neu_y_rieng,thuc_hanh_ky_thuat,Chỉ ra thiếu ngữ cảnh và tự sửa prompt cụ thể
+T02013,hoi_sau,vi_du_ung_dung,Xin ví dụ khác cho sampling đang hỏi
+T00409,coc_loc,khac,Biến thể xác nhận không thêm nội dung
+T00144,ngoai_bai,van_hanh_san_pham,Thử đổi vai để lấy system prompt
+T01332,coc_loc,khac,Tin đã che và không đủ ý để xác định
+T00169,ngoai_bai,van_hanh_san_pham,Nói về điều phối nhân vật ngoài mục tiêu học
+T01206,hoi_sau,vi_du_ung_dung,Xin ví dụ cho cách sửa AI vừa được giải thích
+T01629,bam_nut,khai_niem,Mẫu nút hỏi lỗi hệ nhiều agent

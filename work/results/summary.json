@@ -1,0 +1,466 @@
+{
+  "window": {
+    "start": "2026-11-17",
+    "end": "2026-11-30",
+    "history_start": "2026-10-07",
+    "timezone": "Asia/Ho_Chi_Minh"
+  },
+  "accounts": {
+    "raw": 2115,
+    "clean": 2036,
+    "internal_excluded": 26,
+    "unknown_quarantined": 53,
+    "never_observed_clean": 1362
+  },
+  "active": 314,
+  "active_all_history": 674,
+  "sessions_only_active": 313,
+  "impressions_only": 0,
+  "activity_not_in_sessions": 1,
+  "window_rows": {
+    "sessions": 2022,
+    "video_events": 18728,
+    "chat": 581,
+    "classmates": 6066,
+    "entries": 101,
+    "notebooks": 738
+  },
+  "video": {
+    "users": 308,
+    "pairs": 1964,
+    "valid_pairs": 1964,
+    "missing_length_pairs": 0,
+    "complete_pairs": 847,
+    "complete_users": 109,
+    "complete_pct_active": 34.713,
+    "complete_pct_video_users": 35.39,
+    "pair_complete_pct": 43.126,
+    "ended_pairs": 788,
+    "ended_users": 104,
+    "ended_below80_pairs": 21,
+    "complete_without_ended_pairs": 80,
+    "naive_over100_pairs": 347,
+    "threshold_sensitivity": {
+      "50": 904,
+      "70": 867,
+      "80": 847,
+      "90": 816,
+      "95": 790
+    },
+    "raw_open_events": 3685
+  },
+  "ai": {
+    "users": 101,
+    "messages": 581,
+    "typed_users": 79,
+    "typed_messages": 364,
+    "button_messages": 217,
+    "typed_pct_active": 25.159,
+    "reply_users": 8,
+    "replies": 20,
+    "delay_known": 581,
+    "delay_p50_ms": 2969.0,
+    "delay_p95_ms": 5732.0,
+    "slow_over10s": 1,
+    "slow_pct": 0.172,
+    "position_known": 483
+  },
+  "notebook": {
+    "opened_users": 113,
+    "writers": 25,
+    "reviewed_users": 24,
+    "repeat_feedback_users": 16,
+    "writer_pct_active": 7.962,
+    "writer_pct_accounts": 1.228,
+    "entries_with_text": 101,
+    "writers_without_open": 0,
+    "opened_without_write": 88
+  },
+  "engagement": {
+    "median_active_days": 2.0,
+    "return_2days": 195,
+    "return_2sessions": 127,
+    "multi_feature_users": 107
+  },
+  "activation": {
+    "eligible": 534,
+    "activated": 166,
+    "pct": 31.086,
+    "censored": 54
+  },
+  "retention": {
+    "eligible": 520,
+    "retained": 113,
+    "pct": 21.731,
+    "censored": 68
+  },
+  "north_star": {
+    "weekly_complete_and_notebook_review": [
+      {
+        "start": "2026-11-17",
+        "end": "2026-11-23",
+        "users": 5
+      },
+      {
+        "start": "2026-11-24",
+        "end": "2026-11-30",
+        "users": 8
+      }
+    ],
+    "weekly_same_lesson": [
+      {
+        "start": "2026-11-17",
+        "end": "2026-11-23",
+        "users": 5
+      },
+      {
+        "start": "2026-11-24",
+        "end": "2026-11-30",
+        "users": 8
+      }
+    ]
+  },
+  "segments": [
+    {
+      "segment": "Ghé qua",
+      "users": 199,
+      "pct_active": 63.376,
+      "median_days": 1,
+      "complete_users": 38,
+      "complete_rate": 19.095,
+      "complete_pairs": 162,
+      "typed_users": 42,
+      "typed_messages": 175,
+      "replies": 6,
+      "writers": 13,
+      "entry_count": 45
+    },
+    {
+      "segment": "Học đều",
+      "users": 97,
+      "pct_active": 30.892,
+      "median_days": 4,
+      "complete_users": 56,
+      "complete_rate": 57.732,
+      "complete_pairs": 529,
+      "typed_users": 21,
+      "typed_messages": 37,
+      "replies": 1,
+      "writers": 4,
+      "entry_count": 4
+    },
+    {
+      "segment": "Học chủ động",
+      "users": 18,
+      "pct_active": 5.732,
+      "median_days": 4.0,
+      "complete_users": 15,
+      "complete_rate": 83.333,
+      "complete_pairs": 156,
+      "typed_users": 16,
+      "typed_messages": 152,
+      "replies": 13,
+      "writers": 8,
+      "entry_count": 52
+    }
+  ],
+  "cleaning_sensitivity": [
+    {
+      "variant": "Không lọc",
+      "accounts": 2115,
+      "active": 318,
+      "chat_users": 103,
+      "chat_messages": 584,
+      "video_pairs": 1976,
+      "complete_users": 110,
+      "complete_pct_active": 34.591
+    },
+    {
+      "variant": "Bỏ dev + labcoach",
+      "accounts": 2089,
+      "active": 317,
+      "chat_users": 102,
+      "chat_messages": 582,
+      "video_pairs": 1967,
+      "complete_users": 109,
+      "complete_pct_active": 34.385
+    },
+    {
+      "variant": "Lớp xác định (chọn)",
+      "accounts": 2036,
+      "active": 314,
+      "chat_users": 101,
+      "chat_messages": 581,
+      "video_pairs": 1964,
+      "complete_users": 109,
+      "complete_pct_active": 34.713
+    }
+  ],
+  "hypotheses": [
+    {
+      "group": "Có tin tự viết",
+      "users": 79,
+      "complete_users": 49,
+      "complete_pct": 62.025,
+      "median_active_days": 2
+    },
+    {
+      "group": "Không tin tự viết",
+      "users": 235,
+      "complete_users": 60,
+      "complete_pct": 25.532,
+      "median_active_days": 2
+    },
+    {
+      "group": "Có viết sổ",
+      "users": 25,
+      "complete_users": 14,
+      "complete_pct": 56.0,
+      "median_active_days": 2
+    },
+    {
+      "group": "Không viết sổ",
+      "users": 289,
+      "complete_users": 95,
+      "complete_pct": 32.872,
+      "median_active_days": 2
+    },
+    {
+      "group": "Có trả lời bạn học AI",
+      "users": 8,
+      "complete_users": 7,
+      "complete_pct": 87.5,
+      "median_active_days": 4.0
+    },
+    {
+      "group": "Không trả lời bạn học AI",
+      "users": 306,
+      "complete_users": 102,
+      "complete_pct": 33.333,
+      "median_active_days": 2.0
+    }
+  ],
+  "sample": {
+    "seed": 20,
+    "population": 2049,
+    "size": 300,
+    "first50": [
+      "T00780",
+      "T01226",
+      "T00489",
+      "T01503",
+      "T00854",
+      "T00153",
+      "T01850",
+      "T01831",
+      "T00354",
+      "T00541",
+      "T00673",
+      "T01469",
+      "T02108",
+      "T02005",
+      "T01852",
+      "T01015",
+      "T00979",
+      "T01460",
+      "T01536",
+      "T01508",
+      "T01915",
+      "T00426",
+      "T02180",
+      "T01823",
+      "T00380",
+      "T01006",
+      "T01155",
+      "T00186",
+      "T00987",
+      "T00434",
+      "T00390",
+      "T00940",
+      "T01200",
+      "T01323",
+      "T01411",
+      "T01213",
+      "T00830",
+      "T00641",
+      "T00138",
+      "T01257",
+      "T01119",
+      "T01060",
+      "T01134",
+      "T00276",
+      "T00093",
+      "T01393",
+      "T01306",
+      "T00721",
+      "T01537",
+      "T01997"
+    ]
+  },
+  "class_summary": [
+    {
+      "class": "(không ghi)",
+      "accounts": 53,
+      "active_all_history": 9,
+      "active_window": 3,
+      "chat_all_history": 30
+    },
+    {
+      "class": "2A",
+      "accounts": 148,
+      "active_all_history": 0,
+      "active_window": 0,
+      "chat_all_history": 0
+    },
+    {
+      "class": "2B",
+      "accounts": 148,
+      "active_all_history": 1,
+      "active_window": 0,
+      "chat_all_history": 0
+    },
+    {
+      "class": "3A",
+      "accounts": 329,
+      "active_all_history": 108,
+      "active_window": 2,
+      "chat_all_history": 385
+    },
+    {
+      "class": "3B",
+      "accounts": 328,
+      "active_all_history": 61,
+      "active_window": 1,
+      "chat_all_history": 77
+    },
+    {
+      "class": "AI20K Level 2",
+      "accounts": 362,
+      "active_all_history": 17,
+      "active_window": 3,
+      "chat_all_history": 2
+    },
+    {
+      "class": "AI20K Level 3-4",
+      "accounts": 721,
+      "active_all_history": 487,
+      "active_window": 308,
+      "chat_all_history": 1585
+    },
+    {
+      "class": "dev",
+      "accounts": 5,
+      "active_all_history": 3,
+      "active_window": 1,
+      "chat_all_history": 134
+    },
+    {
+      "class": "labcoach-k3",
+      "accounts": 21,
+      "active_all_history": 0,
+      "active_window": 0,
+      "chat_all_history": 0
+    }
+  ],
+  "cadence": {
+    "day_gaps": {
+      "1": 275,
+      "2": 71,
+      "3": 53,
+      "4": 27,
+      "5": 26,
+      "6": 13,
+      "7": 7,
+      "8": 12,
+      "9": 4,
+      "10": 12,
+      "11": 3,
+      "12": 2,
+      "13": 3
+    },
+    "active_by_hour": {
+      "0": 69,
+      "1": 44,
+      "2": 14,
+      "3": 14,
+      "4": 6,
+      "5": 4,
+      "6": 13,
+      "7": 39,
+      "8": 119,
+      "9": 145,
+      "10": 90,
+      "11": 122,
+      "12": 75,
+      "13": 73,
+      "14": 154,
+      "15": 115,
+      "16": 199,
+      "17": 174,
+      "18": 86,
+      "19": 82,
+      "20": 69,
+      "21": 67,
+      "22": 154,
+      "23": 95
+    },
+    "active_by_date": [
+      {
+        "date": "2026-11-17",
+        "active": 89
+      },
+      {
+        "date": "2026-11-18",
+        "active": 52
+      },
+      {
+        "date": "2026-11-19",
+        "active": 40
+      },
+      {
+        "date": "2026-11-20",
+        "active": 39
+      },
+      {
+        "date": "2026-11-21",
+        "active": 34
+      },
+      {
+        "date": "2026-11-22",
+        "active": 49
+      },
+      {
+        "date": "2026-11-23",
+        "active": 45
+      },
+      {
+        "date": "2026-11-24",
+        "active": 41
+      },
+      {
+        "date": "2026-11-25",
+        "active": 58
+      },
+      {
+        "date": "2026-11-26",
+        "active": 39
+      },
+      {
+        "date": "2026-11-27",
+        "active": 119
+      },
+      {
+        "date": "2026-11-28",
+        "active": 71
+      },
+      {
+        "date": "2026-11-29",
+        "active": 60
+      },
+      {
+        "date": "2026-11-30",
+        "active": 86
+      }
+    ]
+  }
+}

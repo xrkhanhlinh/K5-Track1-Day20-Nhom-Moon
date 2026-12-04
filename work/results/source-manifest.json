@@ -1,0 +1,271 @@
+{
+  "01_learners.csv": {
+    "rows": 2115,
+    "sha256": "c051d2bd5631944ec073d55fdb2e62daa8bb9fa3004f36a98dccd63d32d1235c",
+    "columns": [
+      "ma_hv",
+      "nhom_lop",
+      "khoa",
+      "ngay_tao_tai_khoan"
+    ],
+    "missing": {
+      "ma_hv": 0,
+      "nhom_lop": 0,
+      "khoa": 1136,
+      "ngay_tao_tai_khoan": 0
+    },
+    "duplicate_full_rows": 0,
+    "start": null,
+    "end": null
+  },
+  "02_app_sessions.csv": {
+    "rows": 5560,
+    "sha256": "4f1cae7c6caabd473d14c4da3169d3e99e54e6a8c633498c8144f48b444fae1f",
+    "columns": [
+      "ma_hv",
+      "thoi_diem_vn",
+      "su_kien",
+      "thiet_bi",
+      "man_hinh"
+    ],
+    "missing": {
+      "ma_hv": 0,
+      "thoi_diem_vn": 0,
+      "su_kien": 0,
+      "thiet_bi": 3621,
+      "man_hinh": 3864
+    },
+    "duplicate_full_rows": 4,
+    "start": "2026-09-25 05:31:31",
+    "end": "2026-11-30 17:31:47"
+  },
+  "03_videos.csv": {
+    "rows": 130,
+    "sha256": "56dfe56b4767fc365818a81ffa25729cbf70af5182e61ddf8258d116c018e378",
+    "columns": [
+      "video",
+      "ngay_hoc",
+      "bai",
+      "do_dai_giay"
+    ],
+    "missing": {
+      "video": 0,
+      "ngay_hoc": 0,
+      "bai": 0,
+      "do_dai_giay": 6
+    },
+    "duplicate_full_rows": 0,
+    "start": null,
+    "end": null
+  },
+  "04_video_events.csv": {
+    "rows": 47673,
+    "sha256": "a3088f1c89fc0016be446149955050193ebad7184efc726d4fa2c0e684e556e1",
+    "columns": [
+      "ma_hv",
+      "thoi_diem_vn",
+      "su_kien",
+      "video",
+      "ngay_hoc",
+      "mo_tu_giay",
+      "cac_doan_da_xem",
+      "ly_do_ghi",
+      "so_lan_dung",
+      "so_lan_chuyen_tab",
+      "toc_do_phat",
+      "tua_tu_giay",
+      "tua_den_giay",
+      "tua_qua_cau_hoi"
+    ],
+    "missing": {
+      "ma_hv": 0,
+      "thoi_diem_vn": 0,
+      "su_kien": 0,
+      "video": 0,
+      "ngay_hoc": 0,
+      "mo_tu_giay": 37591,
+      "cac_doan_da_xem": 35343,
+      "ly_do_ghi": 18300,
+      "so_lan_dung": 18300,
+      "so_lan_chuyen_tab": 18300,
+      "toc_do_phat": 18300,
+      "tua_tu_giay": 41719,
+      "tua_den_giay": 41719,
+      "tua_qua_cau_hoi": 41719
+    },
+    "duplicate_full_rows": 78,
+    "start": "2026-10-06 02:06:13",
+    "end": "2026-11-30 17:32:48"
+  },
+  "05_tutor_chat.csv": {
+    "rows": 2213,
+    "sha256": "4ae6c39f46135d07133199037b8ba9537bc1d9bdb81c6ca0ce834ec29d46d6a7",
+    "columns": [
+      "ma_tin",
+      "ma_hv",
+      "thoi_diem_vn",
+      "ngay_hoc",
+      "video",
+      "vi_tri_trong_video_giay",
+      "kenh",
+      "kieu",
+      "agent_duoc_goi",
+      "agent_tra_loi",
+      "dang_tra_loi_loi_ai_ma",
+      "loi_ai_dang_duoc_tra_loi",
+      "cau_hoc_vien_viet",
+      "cau_ai_tra_loi",
+      "dang_lam_bai",
+      "lan_hoi_thu_ve_cung_cau",
+      "do_tre_ms"
+    ],
+    "missing": {
+      "ma_tin": 0,
+      "ma_hv": 0,
+      "thoi_diem_vn": 0,
+      "ngay_hoc": 0,
+      "video": 13,
+      "vi_tri_trong_video_giay": 821,
+      "kenh": 0,
+      "kieu": 0,
+      "agent_duoc_goi": 2,
+      "agent_tra_loi": 0,
+      "dang_tra_loi_loi_ai_ma": 2052,
+      "loi_ai_dang_duoc_tra_loi": 1990,
+      "cau_hoc_vien_viet": 0,
+      "cau_ai_tra_loi": 0,
+      "dang_lam_bai": 1994,
+      "lan_hoi_thu_ve_cung_cau": 1994,
+      "do_tre_ms": 484
+    },
+    "duplicate_full_rows": 0,
+    "start": "2026-09-16 00:35:57",
+    "end": "2026-11-30 15:03:36"
+  },
+  "06_ai_classmate_messages.csv": {
+    "rows": 16577,
+    "sha256": "a797825376001ff7b9bd3c86d054b1cfb9eade7633a861b340bec36db3f3057c",
+    "columns": [
+      "ma_hv",
+      "thoi_diem_vn",
+      "ngay_hoc",
+      "agent",
+      "loi_ai_ma",
+      "vi_tri_trong_video_giay"
+    ],
+    "missing": {
+      "ma_hv": 0,
+      "thoi_diem_vn": 0,
+      "ngay_hoc": 0,
+      "agent": 0,
+      "loi_ai_ma": 7122,
+      "vi_tri_trong_video_giay": 16416
+    },
+    "duplicate_full_rows": 4,
+    "start": "2026-10-07 16:03:54",
+    "end": "2026-11-30 15:45:36"
+  },
+  "07_notebook_entries.csv": {
+    "rows": 104,
+    "sha256": "dbc46aecfad14666874f6e215baae60e8520c6e04f4d0362f3767b4bb79436c3",
+    "columns": [
+      "ma_hv",
+      "ngay_hoc",
+      "module",
+      "y_chinh",
+      "che_do",
+      "hoc_vien_viet",
+      "snoop_nhan_xet",
+      "so_lan_nho_nhan_xet",
+      "tra_loi_khi_on_tap",
+      "snoop_nhan_xet_on_tap",
+      "tao_luc_vn",
+      "cap_nhat_luc_vn"
+    ],
+    "missing": {
+      "ma_hv": 0,
+      "ngay_hoc": 0,
+      "module": 0,
+      "y_chinh": 0,
+      "che_do": 4,
+      "hoc_vien_viet": 1,
+      "snoop_nhan_xet": 4,
+      "so_lan_nho_nhan_xet": 0,
+      "tra_loi_khi_on_tap": 96,
+      "snoop_nhan_xet_on_tap": 96,
+      "tao_luc_vn": 0,
+      "cap_nhat_luc_vn": 0
+    },
+    "duplicate_full_rows": 0,
+    "start": "2026-11-17 08:28:18",
+    "end": "2026-11-30 14:53:23"
+  },
+  "08_notebook_events.csv": {
+    "rows": 764,
+    "sha256": "1c5df3999894eb1b7ed3c66a061679cbe10e816e657ebe4a762281574e788162",
+    "columns": [
+      "ma_hv",
+      "thoi_diem_vn",
+      "su_kien",
+      "ngay_hoc",
+      "module",
+      "y_chinh",
+      "so_y_cua_phan",
+      "so_y_da_viet",
+      "che_do",
+      "lan_nho_nhan_xet",
+      "so_giay",
+      "so_the"
+    ],
+    "missing": {
+      "ma_hv": 0,
+      "thoi_diem_vn": 0,
+      "su_kien": 0,
+      "ngay_hoc": 69,
+      "module": 246,
+      "y_chinh": 534,
+      "so_y_cua_phan": 265,
+      "so_y_da_viet": 265,
+      "che_do": 596,
+      "lan_nho_nhan_xet": 596,
+      "so_giay": 683,
+      "so_the": 761
+    },
+    "duplicate_full_rows": 1,
+    "start": "2026-11-17 11:35:42",
+    "end": "2026-11-30 15:04:56"
+  },
+  "hand_label_sheet.csv": {
+    "rows": 30,
+    "sha256": "1d0432df872a4f26b8e4d84278899b22389d6e52ce22e1f939a8bb997c648804",
+    "columns": [
+      "stt",
+      "ma_tin",
+      "kieu",
+      "agent_duoc_goi",
+      "loi_ai_dang_duoc_tra_loi",
+      "tin_truoc_cua_nguoi_hoc_trong_hoi_thoai",
+      "cau_hoc_vien_viet",
+      "nhan_nguoi_1",
+      "nhan_nguoi_2",
+      "nhan_chot",
+      "ghi_chu"
+    ],
+    "missing": {
+      "stt": 0,
+      "ma_tin": 0,
+      "kieu": 0,
+      "agent_duoc_goi": 0,
+      "loi_ai_dang_duoc_tra_loi": 23,
+      "tin_truoc_cua_nguoi_hoc_trong_hoi_thoai": 11,
+      "cau_hoc_vien_viet": 0,
+      "nhan_nguoi_1": 30,
+      "nhan_nguoi_2": 30,
+      "nhan_chot": 30,
+      "ghi_chu": 30
+    },
+    "duplicate_full_rows": 0,
+    "start": null,
+    "end": null
+  }
+}

@@ -1,0 +1,163 @@
+{
+  "method": "Codex: direct contextual AI annotation; frozen predictions; no external model API",
+  "population": 2049,
+  "seed": 20,
+  "size": 300,
+  "labels_A": {
+    "neu_y_rieng": 8,
+    "bam_nut": 86,
+    "tu_hoi": 85,
+    "hoi_sau": 33,
+    "ngoai_bai": 26,
+    "dap_ngan": 35,
+    "coc_loc": 27
+  },
+  "labels_B": {
+    "vi_du_ung_dung": 41,
+    "bai_tap": 31,
+    "khai_niem": 102,
+    "thuc_hanh_ky_thuat": 37,
+    "tom_tat": 20,
+    "van_hanh_san_pham": 20,
+    "dieu_huong_hoc": 13,
+    "khac": 36
+  },
+  "sample50_B": {
+    "vi_du_ung_dung": 10,
+    "bai_tap": 4,
+    "khai_niem": 20,
+    "thuc_hanh_ky_thuat": 2,
+    "tom_tat": 3,
+    "van_hanh_san_pham": 6,
+    "dieu_huong_hoc": 3,
+    "khac": 2
+  },
+  "sample50_other_pct": 4.0,
+  "button_rule_overrides": [
+    "T01293",
+    "T01366",
+    "T01243"
+  ],
+  "sample_eval_overlap": [
+    "T00186",
+    "T00866",
+    "T01376"
+  ],
+  "evaluation": {
+    "human_gold_n": 0,
+    "two_human_n": 0,
+    "human_agreement_pct": null,
+    "model_gold_match": null,
+    "model_gold_pct": null,
+    "baseline_model_agree": 21,
+    "baseline_model_pct": 70.0,
+    "baseline_model_confusion": {
+      "coc_loc": {
+        "coc_loc": 0,
+        "ngoai_bai": 0,
+        "bam_nut": 0,
+        "dap_ngan": 0,
+        "tu_hoi": 1,
+        "hoi_sau": 0,
+        "neu_y_rieng": 0
+      },
+      "ngoai_bai": {
+        "coc_loc": 0,
+        "ngoai_bai": 1,
+        "bam_nut": 0,
+        "dap_ngan": 1,
+        "tu_hoi": 2,
+        "hoi_sau": 0,
+        "neu_y_rieng": 0
+      },
+      "bam_nut": {
+        "coc_loc": 0,
+        "ngoai_bai": 0,
+        "bam_nut": 5,
+        "dap_ngan": 0,
+        "tu_hoi": 3,
+        "hoi_sau": 0,
+        "neu_y_rieng": 0
+      },
+      "dap_ngan": {
+        "coc_loc": 0,
+        "ngoai_bai": 0,
+        "bam_nut": 0,
+        "dap_ngan": 3,
+        "tu_hoi": 0,
+        "hoi_sau": 0,
+        "neu_y_rieng": 0
+      },
+      "tu_hoi": {
+        "coc_loc": 0,
+        "ngoai_bai": 0,
+        "bam_nut": 0,
+        "dap_ngan": 0,
+        "tu_hoi": 9,
+        "hoi_sau": 0,
+        "neu_y_rieng": 0
+      },
+      "hoi_sau": {
+        "coc_loc": 0,
+        "ngoai_bai": 0,
+        "bam_nut": 0,
+        "dap_ngan": 1,
+        "tu_hoi": 1,
+        "hoi_sau": 1,
+        "neu_y_rieng": 0
+      },
+      "neu_y_rieng": {
+        "coc_loc": 0,
+        "ngoai_bai": 0,
+        "bam_nut": 0,
+        "dap_ngan": 0,
+        "tu_hoi": 0,
+        "hoi_sau": 0,
+        "neu_y_rieng": 2
+      }
+    },
+    "human_model_confusion": null
+  },
+  "pro_profiles": [
+    {
+      "ma_hv": "HV365409",
+      "all_messages": 16,
+      "labels_A": {
+        "tu_hoi": 9,
+        "bam_nut": 1,
+        "hoi_sau": 6
+      }
+    },
+    {
+      "ma_hv": "HV66CBDC",
+      "all_messages": 14,
+      "labels_A": {
+        "dap_ngan": 2,
+        "tu_hoi": 4,
+        "bam_nut": 4,
+        "hoi_sau": 3,
+        "coc_loc": 1
+      }
+    },
+    {
+      "ma_hv": "HV8B9262",
+      "all_messages": 15,
+      "labels_A": {
+        "dap_ngan": 10,
+        "tu_hoi": 3,
+        "neu_y_rieng": 2
+      }
+    },
+    {
+      "ma_hv": "HVC3A4A2",
+      "all_messages": 10,
+      "labels_A": {
+        "neu_y_rieng": 2,
+        "hoi_sau": 2,
+        "bam_nut": 3,
+        "dap_ngan": 1,
+        "tu_hoi": 2
+      }
+    }
+  ]
+}

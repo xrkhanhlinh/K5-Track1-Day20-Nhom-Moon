@@ -1,0 +1,56 @@
+ma_tin,nhan_A,nhan_B,ly_do_ngan
+T00774,tu_hoi,khai_niem,Hỏi định nghĩa workflow
+T00968,bam_nut,bai_tap,Mẫu nút giải thích đáp án sai
+T01221,tu_hoi,vi_du_ung_dung,Xin ví dụ bốn tình huống
+T01312,tu_hoi,khai_niem,Hỏi định nghĩa và cách tính kappa
+T01313,hoi_sau,khai_niem,Hỏi tiếp thành phần may mắn của kappa
+T01314,hoi_sau,khai_niem,Làm rõ cách suy ra đồng thuận ngẫu nhiên
+T01315,hoi_sau,vi_du_ung_dung,Xin ví dụ cho ý đang trao đổi
+T01700,tu_hoi,khai_niem,Hỏi công thức tổng quát
+T01880,tu_hoi,bai_tap,Xin giải thích đáp án nhưng thiếu lượt trước
+T01881,hoi_sau,bai_tap,Xin làm rõ con số trong đáp án
+T01882,hoi_sau,bai_tap,Xin làm rõ từng phép tính của cùng đáp án
+T01883,hoi_sau,bai_tap,Hỏi nguồn gốc công thức vừa được đưa
+T01884,tu_hoi,khai_niem,Hỏi định nghĩa ICC
+T02144,tu_hoi,khai_niem,Hỏi định nghĩa SLI
+T02145,tu_hoi,khai_niem,Hỏi thuật ngữ canary khác ý SLI
+T02146,tu_hoi,khai_niem,Hỏi định nghĩa MCP
+T00959,dap_ngan,khai_niem,Nhắc định nghĩa agent không lý giải
+T00960,dap_ngan,khai_niem,Trả lời lời hỏi AI không có lý do
+T01889,dap_ngan,bai_tap,Chỉ chọn phương án B
+T01890,dap_ngan,bai_tap,Nêu nguyên tắc khóa code chưa giải thích
+T01891,dap_ngan,bai_tap,Nhắc lại nguyên tắc khóa code
+T01892,tu_hoi,khai_niem,Hỏi khái niệm ghép các phần
+T01893,dap_ngan,bai_tap,Báo chưa biết trước câu hỏi AI
+T01894,dap_ngan,bai_tap,Chọn kết luận không GO
+T01898,dap_ngan,khai_niem,Nhắc định nghĩa GO có điều kiện
+T01899,neu_y_rieng,vi_du_ung_dung,Phân biệt cổng bắt buộc với việc có chủ và hạn
+T01900,dap_ngan,khai_niem,Nêu lại định nghĩa chưa thêm lập luận
+T01901,neu_y_rieng,vi_du_ung_dung,Làm rõ loại điều kiện và trách nhiệm cụ thể
+T01902,tu_hoi,khai_niem,Hỏi ma trận hợp đồng ở hội thoại mới
+T01903,tu_hoi,khai_niem,Hỏi ASR khác ý ma trận trước
+T01904,dap_ngan,bai_tap,Đáp ngắn sẽ đo lại không nêu cách
+T01749,dap_ngan,khai_niem,Nhắc giới hạn dữ liệu huấn luyện
+T01750,tu_hoi,tom_tat,Yêu cầu nói lại phương pháp
+T01752,tu_hoi,khai_niem,Hỏi ý nghĩa eval
+T01753,bam_nut,thuc_hanh_ky_thuat,Nghi chép câu gợi ý trùng mẫu
+T01754,bam_nut,thuc_hanh_ky_thuat,Nghi chép câu gợi ý trùng mẫu
+T01755,bam_nut,khai_niem,Nghi chép câu gợi ý trùng mẫu
+T01756,bam_nut,thuc_hanh_ky_thuat,Nghi chép câu gợi ý trùng mẫu
+T01757,tu_hoi,thuc_hanh_ky_thuat,Hỏi cấu trúc trace khác câu hỏi số lượng
+T01758,dap_ngan,vi_du_ung_dung,Nhắc hai định nghĩa không có ví dụ riêng
+T01759,hoi_sau,thuc_hanh_ky_thuat,Hỏi tiếp cách eval harness chạy
+T01760,hoi_sau,khai_niem,Xin giải thích đơn giản cùng thuật ngữ
+T01761,coc_loc,khac,Xác nhận ngắn không thêm nội dung
+T01763,tu_hoi,khai_niem,Hỏi định nghĩa ticket
+T01764,hoi_sau,khai_niem,Nêu lại nhu cầu sau khi bị từ chối
+T01276,neu_y_rieng,khai_niem,Nêu giả thuyết lỗi do thiếu nguồn chuẩn
+T01277,neu_y_rieng,vi_du_ung_dung,Tự nêu phản ví dụ hai file cùng hiệu lực
+T01278,hoi_sau,thuc_hanh_ky_thuat,Hỏi tiếp cách phân định hai nguồn
+T01279,bam_nut,khai_niem,Mẫu nút hỏi lịch sử dữ liệu
+T01280,dap_ngan,khai_niem,Đồng ý ngắn về hash
+T01281,hoi_sau,khai_niem,Xin TA xác nhận tiếp ý hash
+T01386,bam_nut,bai_tap,Mẫu nút giải thích đáp án sai
+T01731,bam_nut,vi_du_ung_dung,Nghi chép câu gợi ý trùng nguyên văn mẫu
+T01732,tu_hoi,khai_niem,Hỏi nội dung tài liệu trong bài
+T01733,tu_hoi,thuc_hanh_ky_thuat,Hỏi cách đo vùng thiệt hại

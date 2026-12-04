@@ -1,0 +1,96 @@
+{
+  "status": "passed",
+  "checks": {
+    "interval_edge_cases": "passed",
+    "original_data_docs_unchanged": true,
+    "all_video_pairs_independently_reconciled": 1964,
+    "random_video_audit_matches": 10,
+    "numerators_denominators_and_segment_partition": "passed",
+    "retention_followup_horizon": "passed",
+    "human_gold_available": 0,
+    "systematic_ai_answer_reviews": 20,
+    "dashboard_png_dimensions": [
+      1440,
+      2180
+    ],
+    "dashboard_aggregate_only_and_six_kpis": "passed",
+    "no_full_long_learner_text_in_public_work_files": true
+  },
+  "video_audit": [
+    {
+      "ma_hv": "HVF8A342",
+      "video": "d02-r2-v03",
+      "production_seconds": 174.2,
+      "independent_seconds": 174.2,
+      "matches": true
+    },
+    {
+      "ma_hv": "HVBD83B3",
+      "video": "d08-r1-v05",
+      "production_seconds": 0.0,
+      "independent_seconds": 0.0,
+      "matches": true
+    },
+    {
+      "ma_hv": "HVAB72D7",
+      "video": "d05-r2-v03",
+      "production_seconds": 225.0,
+      "independent_seconds": 225.0,
+      "matches": true
+    },
+    {
+      "ma_hv": "HVC710AE",
+      "video": "d08-r1-v01",
+      "production_seconds": 0.0,
+      "independent_seconds": 0.0,
+      "matches": true
+    },
+    {
+      "ma_hv": "HVC3A4A2",
+      "video": "d11-r1-v02",
+      "production_seconds": 89.9,
+      "independent_seconds": 89.9,
+      "matches": true
+    },
+    {
+      "ma_hv": "HVEA447C",
+      "video": "d01-r1-v05",
+      "production_seconds": 86.8,
+      "independent_seconds": 86.8,
+      "matches": true
+    },
+    {
+      "ma_hv": "HVF8A342",
+      "video": "d02-r2-v01",
+      "production_seconds": 352.7,
+      "independent_seconds": 352.7,
+      "matches": true
+    },
+    {
+      "ma_hv": "HV233925",
+      "video": "d11-r1-v01",
+      "production_seconds": 0.0,
+      "independent_seconds": 0.0,
+      "matches": true
+    },
+    {
+      "ma_hv": "HV2FBEA3",
+      "video": "d13-r1-v06",
+      "production_seconds": 206.3,
+      "independent_seconds": 206.3,
+      "matches": true
+    },
+    {
+      "ma_hv": "HVA9758D",
+      "video": "d10-r2-v02",
+      "production_seconds": 218.0,
+      "independent_seconds": 218.0,
+      "matches": true
+    }
+  ],
+  "limits": [
+    "Automatic checks do not replace human video audit or human labels.",
+    "No live app screenshot has been supplied.",
+    "AI labels are not validated learning outcomes."
+  ]
+}

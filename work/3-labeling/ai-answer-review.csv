@@ -1,0 +1,21 @@
+ma_hv,ma_tin,dung_nhu_cau_0_2,ro_rang_0_2,co_can_cu_0_2,nhan_xet
+HV365409,T00774,2,1,1,Định nghĩa workflow ngắn nhưng chưa làm rõ điều phối bằng code
+HV365409,T01312,1,2,1,Giải thích kappa nhưng chưa đưa cách tính theo yêu cầu
+HV365409,T01700,0,1,0,Không đưa công thức được hỏi mà chuyển sang yêu cầu đọc ma trận
+HV365409,T01883,1,1,1,Nêu công thức nhưng chưa giải thích nguồn gốc kỳ vọng
+HV365409,T02146,2,2,1,Giải nghĩa MCP rõ; chưa xác minh được mốc bài gốc
+HV8B9262,T00959,1,2,1,Hỏi gợi mở phù hợp nhưng chưa chốt định nghĩa
+HV8B9262,T01890,2,2,1,Giải thích quy tắc khóa code theo ngữ cảnh bài
+HV8B9262,T01894,2,2,1,Đáp đúng trọng tâm ngưỡng bắt buộc không bù bằng chi phí
+HV8B9262,T01900,1,1,1,Lặp câu hỏi khiến vòng trao đổi kéo dài
+HV8B9262,T01904,2,2,1,Chỉ ra phần còn thiếu là cách đo cụ thể
+HV66CBDC,T01749,2,2,1,Làm rõ giới hạn dữ liệu và nhu cầu tra cứu
+HV66CBDC,T01753,2,2,1,Nêu ranh giới gợi ý bằng model và kiểm bằng người
+HV66CBDC,T01756,2,2,0,Nêu các mốc số trace nhưng không đưa căn cứ kiểm chứng
+HV66CBDC,T01759,2,2,1,Mô tả được vòng chạy eval harness
+HV66CBDC,T01764,2,2,1,Giải thích ticket đúng trọng tâm; số tiền cần bài gốc để xác minh
+HVC3A4A2,T01276,1,2,1,Phản hồi được giả thuyết nhưng tiếp tục hỏi thay vì giải thích
+HVC3A4A2,T01278,1,1,1,Lặp lại chính câu hỏi của người học
+HVC3A4A2,T01280,1,2,2,Nhận xét hash theo byte đúng logic nhưng vẫn hỏi tiếp
+HVC3A4A2,T01386,2,2,1,Phân biệt tìm thiếu chứng cứ và xếp hạng lại rõ
+HVC3A4A2,T01733,2,2,1,Định nghĩa vùng thiệt hại và gợi ý bằng chứng kiểm tra
