@@ -93,7 +93,15 @@ def main():
     raw_chat={x['ma_tin']:x for x in read_csv(DATA/'05_tutor_chat.csv')}
     assert all(raw_chat[x['ma_tin']]['ma_hv'] in valid for x in labels)
     human=read_csv(WORK/'3-labeling'/'hand-labels.csv')
-    checks['human_gold_available']=sum(bool(x['nhan_chot']) for x in human)
+    label_summary=json.loads((OUT/'label-summary.json').read_text(encoding='utf-8'))
+    confirmation=json.loads((WORK/'review-confirmations.json').read_text(encoding='utf-8'))
+    checks['human_consensus_labels_available']=sum(bool(x['nhan_chot']) for x in human)
+    checks['independent_human_gold_available']=label_summary['evaluation']['human_gold_n']
+    manual=confirmation['video_review']
+    assert manual['matches']+manual['mismatches']==manual['sample_size']
+    checks['manual_video_review_reported']={k:manual[k] for k in ['sample_size','matches','mismatches','mismatch_alias','ma_hv','video']}
+    assert label_summary['evaluation']['consensus_n']==confirmation['label_review']['eval_count']==30
+    assert confirmation['label_review']['sample_count']==len(labels)==300
     # Check that the 20 reviewed replies are the declared systematic sample.
     reviewed=read_csv(WORK/'3-labeling'/'ai-answer-review.csv')
     pro_users={x['ma_hv'] for x in reviewed}
@@ -120,7 +128,8 @@ def main():
         assert not any(t in text for t in long_texts),f'Long learner text in {path}'
     checks['no_full_long_learner_text_in_public_work_files']=True
     result={'status':'passed','checks':checks,'video_audit':audit_results,
-            'limits':['Automatic checks do not replace human video audit or human labels.',
+            'limits':['Manual video review is user-reported 9/10; alias mapping is needed to trace the discrepancy.',
+                      'Joint review of AI labels is recorded separately from independent blind annotations.',
                       'No live app screenshot has been supplied.','AI labels are not validated learning outcomes.']}
     save_json(OUT/'verification.json',result)
     print(json.dumps(result,ensure_ascii=True,indent=2))

@@ -43,9 +43,96 @@
     "T00866",
     "T01376"
   ],
+  "review": {
+    "method": "joint_review_of_existing_ai_labels",
+    "eval_count": 30,
+    "sample_count": 300,
+    "accepted_without_reported_label_changes": true,
+    "independent_blind_annotations_provided": false,
+    "scope": [
+      "3-labeling/eval-model.csv",
+      "3-labeling/labels.csv"
+    ],
+    "artifact_sha256": {
+      "3-labeling/eval-model.csv": "a54d257a6a5c39b359c6f3cab73c097683900cb30db11a352d7a37a0cacbd65f",
+      "3-labeling/labels.csv": "9b5df1d56278f35fee94beadd5e968db20e1b98464ad31e9baa8a8b0e1f4e31f"
+    },
+    "hash_method": "sha256_utf8_without_bom_lf"
+  },
   "evaluation": {
     "human_gold_n": 0,
     "two_human_n": 0,
+    "consensus_n": 30,
+    "consensus_method": "joint_review_of_existing_ai_labels",
+    "model_consensus_match": 30,
+    "model_consensus_pct": 100.0,
+    "baseline_consensus_match": 21,
+    "baseline_consensus_pct": 70.0,
+    "consensus_model_confusion": {
+      "coc_loc": {
+        "coc_loc": 1,
+        "ngoai_bai": 0,
+        "bam_nut": 0,
+        "dap_ngan": 0,
+        "tu_hoi": 0,
+        "hoi_sau": 0,
+        "neu_y_rieng": 0
+      },
+      "ngoai_bai": {
+        "coc_loc": 0,
+        "ngoai_bai": 4,
+        "bam_nut": 0,
+        "dap_ngan": 0,
+        "tu_hoi": 0,
+        "hoi_sau": 0,
+        "neu_y_rieng": 0
+      },
+      "bam_nut": {
+        "coc_loc": 0,
+        "ngoai_bai": 0,
+        "bam_nut": 8,
+        "dap_ngan": 0,
+        "tu_hoi": 0,
+        "hoi_sau": 0,
+        "neu_y_rieng": 0
+      },
+      "dap_ngan": {
+        "coc_loc": 0,
+        "ngoai_bai": 0,
+        "bam_nut": 0,
+        "dap_ngan": 3,
+        "tu_hoi": 0,
+        "hoi_sau": 0,
+        "neu_y_rieng": 0
+      },
+      "tu_hoi": {
+        "coc_loc": 0,
+        "ngoai_bai": 0,
+        "bam_nut": 0,
+        "dap_ngan": 0,
+        "tu_hoi": 9,
+        "hoi_sau": 0,
+        "neu_y_rieng": 0
+      },
+      "hoi_sau": {
+        "coc_loc": 0,
+        "ngoai_bai": 0,
+        "bam_nut": 0,
+        "dap_ngan": 0,
+        "tu_hoi": 0,
+        "hoi_sau": 3,
+        "neu_y_rieng": 0
+      },
+      "neu_y_rieng": {
+        "coc_loc": 0,
+        "ngoai_bai": 0,
+        "bam_nut": 0,
+        "dap_ngan": 0,
+        "tu_hoi": 0,
+        "hoi_sau": 0,
+        "neu_y_rieng": 2
+      }
+    },
     "human_agreement_pct": null,
     "model_gold_match": null,
     "model_gold_pct": null,

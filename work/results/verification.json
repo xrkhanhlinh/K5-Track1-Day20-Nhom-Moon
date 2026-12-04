@@ -7,7 +7,16 @@
     "random_video_audit_matches": 10,
     "numerators_denominators_and_segment_partition": "passed",
     "retention_followup_horizon": "passed",
-    "human_gold_available": 0,
+    "human_consensus_labels_available": 30,
+    "independent_human_gold_available": 0,
+    "manual_video_review_reported": {
+      "sample_size": 10,
+      "matches": 9,
+      "mismatches": 1,
+      "mismatch_alias": "P07–V03",
+      "ma_hv": null,
+      "video": null
+    },
     "systematic_ai_answer_reviews": 20,
     "dashboard_png_dimensions": [
       1440,
@@ -89,7 +98,8 @@
     }
   ],
   "limits": [
-    "Automatic checks do not replace human video audit or human labels.",
+    "Manual video review is user-reported 9/10; alias mapping is needed to trace the discrepancy.",
+    "Joint review of AI labels is recorded separately from independent blind annotations.",
     "No live app screenshot has been supplied.",
     "AI labels are not validated learning outcomes."
   ]

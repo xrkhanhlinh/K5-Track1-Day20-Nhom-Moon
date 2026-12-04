@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-04",
+  "source": "User confirmation in this conversation",
+  "label_review": {
+    "method": "joint_review_of_existing_ai_labels",
+    "eval_count": 30,
+    "sample_count": 300,
+    "accepted_without_reported_label_changes": true,
+    "independent_blind_annotations_provided": false,
+    "scope": [
+      "3-labeling/eval-model.csv",
+      "3-labeling/labels.csv"
+    ],
+    "artifact_sha256": {
+      "3-labeling/eval-model.csv": "a54d257a6a5c39b359c6f3cab73c097683900cb30db11a352d7a37a0cacbd65f",
+      "3-labeling/labels.csv": "9b5df1d56278f35fee94beadd5e968db20e1b98464ad31e9baa8a8b0e1f4e31f"
+    },
+    "hash_method": "sha256_utf8_without_bom_lf"
+  },
+  "video_review": {
+    "method": "manual_comparison_reported_by_user",
+    "sample_size": 10,
+    "matches": 9,
+    "mismatches": 1,
+    "mismatch_alias": "P07–V03",
+    "reported_reason": "Repeated viewing segments caused a discrepancy between the manual viewing-time assessment and the system result.",
+    "ma_hv": null,
+    "video": null,
+    "mapping_status": "Awaiting source IDs; do not infer a mapping from the alias.",
+    "same_as_generated_random_sample": null,
+    "resolution_status": "Reported discrepancy recorded; original events not yet traced for this alias."
+  }
+}

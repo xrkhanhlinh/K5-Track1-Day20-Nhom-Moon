@@ -90,7 +90,7 @@ def main():
 <article class="panel"><h3>Video · Ai còn có dấu vết phát ở từng mốc?</h3><p>{v['users']} người mở / có log video · {v['valid_pairs']} cặp có độ dài xác định</p>{reach}<div class="footnote">Chỉ tính đoạn đã phát chạm vị trí, có khử trùng. Tua có thể làm đường không đơn điệu; đây không phải đường sống sót hay bằng chứng chú ý.</div></article>
 <article class="panel"><h3>AI · Câu hỏi tập trung ở đâu trong bài?</h3><p>Trục dọc: ngày học · trục ngang: phút trong video · cỡ chấm: số tin trong ô 2 phút</p>{heatmap(d['ai_heatmap'])}<div class="footnote">{ai['position_known']}/{ai['messages']} tin có vị trí; không nối trực tiếp mã video chat với danh mục. Độ trễ p95: {ai['delay_p95_ms']/1000:.2f}s.</div></article>
 <article class="panel"><h3>Sổ hiểu bài · Từ mở sổ đến viết</h3><p>{n['opened_users']} người mở · {n['writers']} người viết · {n['repeat_feedback_users']} người nhờ nhận xét ≥2 lần</p>{notebook}<div class="footnote">Mỗi người tính một lần/ngày. Nhận xét lần ≥2 chỉ là proxy thử lại; bản xuất không giữ các phiên bản văn bản.</div></article>
-<article class="panel"><h3>AI · Có bao nhiêu tin thật sự đào sâu?</h3><p>Mẫu ngẫu nhiên 300/2.049 tin, toàn lịch sử sau lọc · seed 20 · nhãn AI chưa có gold người</p>{labelbars}<div class="footnote">Hỏi sâu + nêu ý riêng: {sum(lab['labels_A'].get(k,0) for k in ['hoi_sau','neu_y_rieng'])}/300. Phân bố này khác kỳ KPI; không dùng để xếp từng người.</div></article>
+<article class="panel"><h3>AI · Có bao nhiêu tin thật sự đào sâu?</h3><p>Mẫu 300/2.049 tin toàn lịch sử · seed 20 · nhóm đã duyệt nhãn AI; chưa có đánh giá độc lập</p>{labelbars}<div class="footnote">Hỏi sâu + nêu ý riêng: {sum(lab['labels_A'].get(k,0) for k in ['hoi_sau','neu_y_rieng'])}/300. Phân bố này khác kỳ KPI; không dùng để xếp từng người.</div></article>
 </section>
 <div class="section-label"><h2>C. Người dùng khác nhau thế nào?</h2><span class="muted">Nhóm loại trừ nhau · tổng = {active} người</span></div>
 <article class="panel"><table><thead><tr><th>Nhóm</th><th>Quy mô</th><th>Có video ≥80%</th><th>Tin ngoài mẫu</th><th>Người viết sổ</th></tr></thead><tbody>{segment_rows}</tbody></table><div class="footnote">Ghé qua: 1–2 ngày. Học đều: ≥3 ngày, chưa đạt điều kiện chủ động. Học chủ động: ≥3 ngày và (≥5 tin ngoài mẫu hoặc ≥2 reply hoặc ≥2 ý sổ kèm nhận xét). So sánh độ hoàn thành video vì chỉ số này không dùng để chia nhóm.</div></article>
@@ -98,7 +98,7 @@ def main():
 <footer>Nguồn: 01–08 trong data/; mã tính tại work/scripts/; quy tắc tại work/2-metrics-dashboard.md. Nguồn HTML chỉ chứa số tổng hợp, không chứa hội thoại hay mã người học. Các số là mô tả quan sát; chưa có điểm hiểu bài trước/sau hay lịch buổi lớp.</footer>
 </main></body></html>'''
     dest=WORK/'dashboard';dest.mkdir(exist_ok=True)
-    (dest/'dashboard.html').write_text(page,encoding='utf-8')
+    (dest/'dashboard.html').write_text(page,encoding='utf-8',newline='\n')
     print(f'Created {dest/"dashboard.html"}')
 
 

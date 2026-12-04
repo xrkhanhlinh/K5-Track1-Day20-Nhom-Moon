@@ -14,7 +14,9 @@ Mục tiêu là đo người học nhận giá trị, không chỉ app bận. Tr
 
 **Retention 21,73% tính thế nào?** Ngày đầu quan sát từ 07/10; có hành động học ở ngày 7–13; mẫu số 520 người đủ 14 ngày đến 30/11. Loại 68 người chưa đủ kỳ. Đây là retention first-observed, không khẳng định cohort người dùng mới thật.
 
-**AI có đúng không?** Có 300 nhãn AI nhưng chưa có gold người; không báo accuracy giả. Baseline và lần đọc ngữ cảnh khớp 21/30 chỉ là consistency. T00858 nhắc rằng reply có thể ngoài bài, T00975 có thể là hỏi sâu, T01544 là câu trùng gợi ý.
+**AI có đúng không?** Nhóm đã duyệt cả mẫu 300 và phiếu 30. So nhãn chốt sau duyệt, v2 khớp 30/30 và baseline khớp 21/30. Vì nhãn chốt được chấp nhận sau khi xem AI nên đây là mức nhất quán sau rà soát, không phải accuracy trên tập độc lập. T00858 nhắc rằng reply có thể ngoài bài, T00975 có thể là hỏi sâu, T01544 là câu trùng gợi ý.
+
+**Kiểm tay khớp bao nhiêu?** Nhóm xác nhận 9/10 cặp, cặp lệch P07–V03 liên quan đoạn xem lặp. Cần mã gốc để mở event và phân biệt tổng giây phát với độ phủ duy nhất. Kiểm hai thuật toán tự động khớp 10/10 mẫu seed 20 và 1.964 cặp toàn tập; chưa xác định đó có phải cùng mẫu kiểm tay của nhóm không.
 
 **Bằng chứng AI có vấn đề?** T01763 hỏi ticket bị từ chối, T01764 hỏi lại thì được giải thích. T01884 hỏi ICC bị chuyển sang chọn đáp án. T01881–T01883 hỏi tiếp nguồn gốc phép tính nhưng phản hồi chủ yếu lặp công thức. Không suy ra tỷ lệ lỗi toàn sản phẩm từ những ca này.
 
@@ -27,4 +29,4 @@ Mục tiêu là đo người học nhận giá trị, không chỉ app bận. Tr
 - Không có lịch lớp: chưa xác nhận “trước buổi lớp”.
 - Phát video không chứng minh chú ý; nhận xét nhiều lần không chứng minh đã sửa.
 - Mẫu nhãn toàn lịch sử khác kỳ KPI 14 ngày.
-- Chưa có ảnh trải nghiệm và nhãn tay thì nói đúng trạng thái, không nhận đã thực hiện.
+- Nhãn chốt đã được nhóm duyệt và kiểm tay đã báo 9/10; còn thiếu ảnh trải nghiệm, lượt nhãn tay độc lập và mã nguồn cặp lệch.

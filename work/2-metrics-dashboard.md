@@ -92,7 +92,13 @@ Lấy mẫu ngẫu nhiên từ 1.964 cặp đủ độ dài, seed 20. Code chín
 | HV2FBEA3 | d13-r1-v06 | 206.3 | 206.3 | 100,00% | 1 | 1 |
 | HVA9758D | d10-r2-v02 | 218.0 | 218.0 | 100,00% | 1 | 1 |
 
-Khoảng hợp đoạn cụ thể nằm trong `results/video-audit.csv`; `human_confirmed` vẫn để trống. Đây là **đối chiếu tự động có AI hỗ trợ**, chưa thay thế việc người học đọc từng dòng và xác nhận 10/10 theo yêu cầu kiểm tay của đề. Không ghi một lượt kiểm tay chưa thực hiện.
+Khoảng hợp đoạn cụ thể của mẫu tự động nằm trong `results/video-audit.csv`. Đối chiếu hai thuật toán khớp 10/10 cặp mẫu và toàn bộ 1.964 cặp đủ độ dài. Đây là kiểm cách triển khai, được báo riêng với kết quả kiểm tay bên dưới.
+
+**Kết quả kiểm tay do nhóm xác nhận ngày 04/12/2026:** đã so thủ công 10 cặp người × video với kết luận đạt ngưỡng 80%; **khớp 9/10 = 90,00%**. Cặp lệch được nhóm đặt mã **P07–V03**; nhóm ghi nhận có đoạn xem lặp khiến thời lượng đánh giá thủ công và kết quả hệ thống chưa đồng nhất. Lưu xác nhận tại `review-confirmations.json`.
+
+Cần quy đổi mã P07–V03 sang `ma_hv` và `video` để mở đúng các event và kết luận bên nào đang cộng trùng. Luật báo cáo là **hợp đoạn duy nhất**, không cộng số giây phát lại để suy ra độ phủ; tổng giây phát và độ phủ nội dung trả lời hai câu hỏi khác nhau. Chưa sửa số KPI chỉ từ mô tả một mã chưa nối nguồn. Chưa xác định mẫu kiểm tay có trùng mẫu seed 20 ở bảng trên không, nên không tự đánh dấu `human_confirmed` cho các ID của mẫu tự động. Chín cặp khớp được báo ở mức tổng theo xác nhận, không tạo thêm mã cặp chưa được cung cấp.
+
+**Phản hồi quan sát từ người học:** những người được xem xét thường chỉ xem video, không ghi chú hay hỏi. Đối chiếu toàn tập trong cùng kỳ cho thấy 201/308 người có log video không có tin chat hoặc bản viết sổ (65,26%); trong nhóm đó 39/201 người có ít nhất một video đạt 80%. Quan sát “chủ yếu xem” phù hợp với dữ liệu, nhưng khác kết luận “xem đủ”. Không có log ghi chú trong sổ cũng không chứng minh người học không ghi chú ngoài app.
 
 ## Đối chiếu với AI
 
@@ -135,4 +141,4 @@ Phần B có đường chạm mốc video, mật độ chat theo vị trí / ng�
 | H2: 25 người viết sổ và 289 người không viết đều có trung vị 2 ngày hoạt động; 25/113 người mở đã viết | Chưa ủng hộ giả thuyết quay lại đều hơn theo trung vị. Có nút thắt từ mở sang viết; cửa sổ mới 14 ngày | Thử khởi tạo một ý ngắn; đo cohort writer với cửa sổ theo dõi bằng nhau |
 | N3: 21 cặp ended dưới 80%; 80 cặp đạt 80% không ended | Tới cuối và phủ đủ nội dung khác nhau; theo dõi event thay coverage làm đổi kết luận | Dùng hợp đoạn; giữ cả hai số và kiểm ngưỡng bằng kết quả hiểu bài |
 
-H3 được đối chiếu ở `3-labeling/agreement.md` và 4 hồ sơ ở `4-segments.md`. Mọi kết luận về học sâu từ nhãn AI là tạm thời vì chưa có gold người. Thiếu điểm trước / sau, chất lượng câu trả lời được chấm độc lập và lịch buổi lớp; chưa thể trả lời chắc “hiểu bài trước buổi lớp”.
+H3 được đối chiếu ở `3-labeling/agreement.md` và 4 hồ sơ ở `4-segments.md`. Hai thành viên đã duyệt và chốt nhãn AI của mẫu 300 và phiếu 30; đánh giá độc lập chưa xem AI vẫn chưa có, nên kết luận độ sâu cần đọc cùng giới hạn này. Thiếu điểm trước / sau, chất lượng câu trả lời được chấm độc lập và lịch buổi lớp; chưa thể trả lời chắc “hiểu bài trước buổi lớp”.

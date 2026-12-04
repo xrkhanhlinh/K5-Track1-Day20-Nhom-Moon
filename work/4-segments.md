@@ -68,6 +68,8 @@ Trung bình /6: HV365409: 3.4, HV8B9262: 4.4, HV66CBDC: 4.8, HVC3A4A2: 4.4. Đâ
 
 ## So với số đông
 
+Trong kỳ 17–30/11, **201/308 người có log video (65,26%) không có tin chat hay bản viết sổ trong cùng kỳ**. Điều này phù hợp nhận xét người dùng cung cấp sau khi xem xét hành vi: phần lớn chỉ xem. Tuy vậy, chỉ 39/201 người thuộc nhóm này có ít nhất một video đạt ngưỡng (19,40%). “Có xem”, “xem đủ”, “có hỏi / viết sổ” và “hiểu bài” là các mức khác nhau; không coi không hỏi AI là bằng chứng không hiểu. Đây là đối chiếu toàn tập, không gán các số này cho mẫu kiểm tay 10 cặp khi chưa xác nhận ID và kết quả mẫu.
+
 Mẫu 300 có 8/300 tin ý riêng và 33/300 hỏi sâu. Trong bốn hồ sơ có cả hỏi để hiểu, đối thoại xây dựng lý do và nhiều lượt chỉ nhắc định nghĩa. HV8B9262 có 10/15 tin đáp ngắn dù nhiều reply; HV66CBDC có 4/14 câu trùng gợi ý. Điều này bác bỏ cách lấy số tin hoặc kiểu reply thay cho độ sâu. Các tỷ lệ cá nhân được đọc trên toàn bộ tin của người được chọn, không ngoại suy cho toàn bộ người học hoặc mọi pro user.
 
 ## Hai insight có dẫn chứng từ ít nhất hai người

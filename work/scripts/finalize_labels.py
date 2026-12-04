@@ -1,9 +1,15 @@
 """Validate and summarize frozen AI annotations. Does not manufacture human gold."""
 from collections import Counter
+import hashlib
 import json
 from analyze import WORK, DATA, OUT, LABEL_A, read_csv, write_csv, save_json, button, ratio
 
 B = ['khai_niem','vi_du_ung_dung','thuc_hanh_ky_thuat','bai_tap','tom_tat','dieu_huong_hoc','van_hanh_san_pham','khac']
+
+
+def artifact_digest(path):
+    """Hash label content independently of Git's LF/CRLF and Excel's UTF-8 BOM."""
+    return hashlib.sha256(path.read_text(encoding='utf-8-sig').encode('utf-8')).hexdigest()
 
 
 def confusion(reference, prediction, ids):
@@ -44,7 +50,13 @@ def main():
     pred={r['ma_tin']:r['nhan_A'] for r in eval_rows}
     baseline={r['ma_tin']:r['nhan_A'] for r in read_csv(folder/'baseline-eval.csv')}
     ids=[r['ma_tin'] for r in human]
-    gold={r['ma_tin']:r['nhan_chot'] for r in human if r['nhan_chot'] in LABEL_A}
+    consensus={r['ma_tin']:r['nhan_chot'] for r in human if r['nhan_chot'] in LABEL_A}
+    confirmation=json.loads((WORK/'review-confirmations.json').read_text(encoding='utf-8'))
+    review=confirmation['label_review']
+    for name,digest in review.get('artifact_sha256',{}).items():
+        assert artifact_digest(WORK/name)==digest, f'Reviewed artifact changed: {name}'
+    # A jointly accepted AI label is a consensus, not a blind independent target.
+    gold=consensus if review['method']=='independent_annotation' else {}
     two_humans=[r for r in human if r['nhan_nguoi_1'] in LABEL_A and r['nhan_nguoi_2'] in LABEL_A]
     pair_match=sum(r['nhan_nguoi_1']==r['nhan_nguoi_2'] for r in two_humans)
     # Sample-vs-eval overlap is reported, never described as an untouched holdout.
@@ -55,7 +67,15 @@ def main():
              'sample50_other_pct':ratio(sum(r['nhan_B']=='khac' for r in annotations[:50]),50),
              'button_rule_overrides':overrides,
              'sample_eval_overlap':sorted(set(expected)&set(ids)),
+             'review':review,
              'evaluation':{'human_gold_n':len(gold),'two_human_n':len(two_humans),
+                           'consensus_n':len(consensus),
+                           'consensus_method':review['method'],
+                           'model_consensus_match':sum(pred[id_]==g for id_,g in consensus.items()),
+                           'model_consensus_pct':ratio(sum(pred[id_]==g for id_,g in consensus.items()),len(consensus)),
+                           'baseline_consensus_match':sum(baseline[id_]==g for id_,g in consensus.items()),
+                           'baseline_consensus_pct':ratio(sum(baseline[id_]==g for id_,g in consensus.items()),len(consensus)),
+                           'consensus_model_confusion':confusion(consensus,pred,consensus) if consensus else None,
                            'human_agreement_pct':ratio(pair_match,len(two_humans)),
                            'model_gold_match':sum(pred[id_]==g for id_,g in gold.items()) if gold else None,
                            'model_gold_pct':ratio(sum(pred[id_]==g for id_,g in gold.items()),len(gold)),

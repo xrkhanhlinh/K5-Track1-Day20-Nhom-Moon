@@ -78,6 +78,9 @@
   },
   "engagement": {
     "median_active_days": 2.0,
+    "video_only_users": 201,
+    "video_only_complete_users": 39,
+    "video_only_pct_video_users": 65.26,
     "return_2days": 195,
     "return_2sessions": 127,
     "multi_feature_users": 107
