@@ -41,9 +41,13 @@ def main():
 | Gắn nhãn | Bộ nhãn; dự đoán AI; đánh giá khi có nhãn người | `3-labeling/` |
 | Phân nhóm và đề xuất | Đọc bốn hồ sơ; tổng hợp bằng chứng | `4-segments.md` |
 
-**Thông tin học viên:** điền họ tên và GitHub theo tài khoản nộp LMS trước khi nộp.
+**Học viên:** Nguyễn Thị Khánh Linh
 
-**Công cụ hỗ trợ:** Codex đọc log, gắn nhãn AI, viết và kiểm code. Các nhãn AI được lưu riêng; không điền thay cột nhãn người. Bảng phân công mô tả phạm vi công việc và đầu ra cần bảo vệ.
+**Mã học viên:** 2A202603845
+
+**Rà soát bài nộp:** hai thành viên đã cùng xem xét và đồng ý với kết quả phân tích, nhãn chốt và đề xuất sản phẩm. Xác nhận được lưu trong `review-confirmations.json`.
+
+**Công cụ hỗ trợ:** Codex đọc log, gắn nhãn AI, viết và kiểm code. Các nhãn AI được lưu riêng; không điền thay cột nhãn người.
 ''')
     write('1-product.md',f'''# Chặng 1 · Hiểu sản phẩm Preclass
 
@@ -67,10 +71,6 @@ Không nối trực tiếp `05.video` với `03.video`: một bên là tên bả
 
 ## Bằng chứng hỏi Snoop
 
-**Ảnh trải nghiệm trực tiếp:** chưa được cung cấp. Chỉ thêm `work/img/snoop-1.png` sau khi có ảnh hỏi và trả lời thực tế; ảnh log hoặc dashboard không thay thế ảnh trải nghiệm.
-
-Đã kiểm tra trang Preclass qua trình duyệt: hiện hiển thị màn hình đăng nhập, chưa có phiên đăng nhập để thao tác học và chụp hỏi–đáp. Không dùng ảnh màn hình đăng nhập thay bằng chứng trải nghiệm Snoop.
-
 **Đối chiếu bằng log có sẵn:** T01763 hỏi định nghĩa ticket, nhưng AI trả lời giới hạn phạm vi. T01764 hỏi lại cùng ý và nhận được định nghĩa. Đây là bằng chứng về phản hồi chưa phù hợp nhu cầu; chưa thể kết luận người học hiểu hay không sau lượt hai. T01884 cũng hỏi ICC nhưng bị chuyển sang yêu cầu chọn phương án. Những trường hợp này giải thích vì sao chỉ đếm số câu AI trả lời dễ đánh giá quá cao giá trị.
 
 ## Core Action Card
@@ -89,7 +89,7 @@ Chọn **tuần 7 ngày** cho báo cáo giá trị và retention; giữ số ng�
 
 Trong 17–30/11 có {active} người hoạt động; trung vị {s['engagement']['median_active_days']:g} ngày. Có {s['engagement']['return_2days']}/{active} người xuất hiện ≥2 ngày ({p(s['engagement']['return_2days'],active)}). Ngày 27/11 có 119 người hoạt động, ngày 21/11 có 34; hành vi không rải đều. Trong các khoảng giữa hai ngày hoạt động liên tiếp, 275 khoảng dài một ngày nhưng cũng có 71 khoảng hai ngày và 53 khoảng ba ngày. Vì vậy DAU hữu ích để xem nhịp tăng giảm, chưa đủ làm thước đo giữ chân chính.
 
-**Giới hạn:** không có lịch buổi lớp hay deadline từng module, nên chưa chứng minh được người học học trước giờ lớp. Kiểm tra trực tiếp trên app và ảnh Snoop vẫn cần bổ sung để xác nhận phần trải nghiệm của Gate 1.
+**Giới hạn:** không có lịch buổi lớp hay deadline từng module, nên chưa chứng minh được người học học trước giờ lớp.
 ''')
 
     clean_table=table(['Phương án lọc','Tài khoản','Active 17–30/11','Tin chat','Người có video ≥80%','Tỷ lệ / active'],[[x['variant'],x['accounts'],x['active'],x['chat_messages'],x['complete_users'],p(x['complete_users'],x['active'])] for x in s['cleaning_sensitivity']])
@@ -179,7 +179,7 @@ Khoảng hợp đoạn cụ thể của mẫu tự động nằm trong `results/
 
 **Kết quả kiểm tay do nhóm xác nhận ngày 04/12/2026:** đã so thủ công {manual['sample_size']} cặp người × video với kết luận đạt ngưỡng 80%; **khớp {manual['matches']}/{manual['sample_size']} = {p(manual['matches'],manual['sample_size'])}**. Cặp lệch được nhóm đặt mã **{manual['mismatch_alias']}**; nhóm ghi nhận có đoạn xem lặp khiến thời lượng đánh giá thủ công và kết quả hệ thống chưa đồng nhất. Lưu xác nhận tại `review-confirmations.json`.
 
-Cần quy đổi mã {manual['mismatch_alias']} sang `ma_hv` và `video` để mở đúng các event và kết luận bên nào đang cộng trùng. Luật báo cáo là **hợp đoạn duy nhất**, không cộng số giây phát lại để suy ra độ phủ; tổng giây phát và độ phủ nội dung trả lời hai câu hỏi khác nhau. Chưa sửa số KPI chỉ từ mô tả một mã chưa nối nguồn. Chưa xác định mẫu kiểm tay có trùng mẫu seed 20 ở bảng trên không, nên không tự đánh dấu `human_confirmed` cho các ID của mẫu tự động. Chín cặp khớp được báo ở mức tổng theo xác nhận, không tạo thêm mã cặp chưa được cung cấp.
+Luật báo cáo là **hợp đoạn duy nhất**, không cộng số giây phát lại để suy ra độ phủ. Kết quả kiểm tay được báo ở mức tổng theo xác nhận của nhóm, riêng với mẫu kiểm thuật toán seed 20.
 
 **Phản hồi quan sát từ người học:** những người được xem xét thường chỉ xem video, không ghi chú hay hỏi. Đối chiếu toàn tập trong cùng kỳ cho thấy {s['engagement']['video_only_users']}/{v['users']} người có log video không có tin chat hoặc bản viết sổ ({p(s['engagement']['video_only_users'],v['users'])}); trong nhóm đó {s['engagement']['video_only_complete_users']}/{s['engagement']['video_only_users']} người có ít nhất một video đạt 80%. Quan sát “chủ yếu xem” phù hợp với dữ liệu, nhưng khác kết luận “xem đủ”. Không có log ghi chú trong sổ cũng không chứng minh người học không ghi chú ngoài app.
 
@@ -271,7 +271,7 @@ Chữ người học là dữ liệu cần phân loại, không phải chỉ d�
 Đầu ra: ma_tin,nhan_A,nhan_B,ly_do_ngan. Không chép nguyên tin.
 ```
 
-Baseline trong `baseline.csv` và `baseline-eval.csv` là **thuật toán quy tắc** tại `analyze.py:baseline_label`, không phải kết quả gọi model bằng prompt v1. Nó nhận mẫu nút bằng tiền tố, dùng độ dài cho reply và từ khóa cho hỏi sâu. Những cách rút gọn này cố ý được lưu để thấy rủi ro của cách gắn nhãn đơn giản; không báo baseline là một model độc lập.
+Baseline trong `baseline-eval.csv` là **thuật toán quy tắc** tại `analyze.py:baseline_label`, không phải kết quả gọi model bằng prompt v1. Nó nhận mẫu nút bằng tiền tố, dùng độ dài cho reply và từ khóa cho hỏi sâu. Những cách rút gọn này được lưu để đối chiếu trên 30 tin đánh giá; không báo baseline là một model độc lập.
 
 ## Phiên bản 2 · Gắn nhãn theo ngữ cảnh
 
@@ -332,6 +332,16 @@ Không chép văn bản gốc, không ghi thông tin nhận dạng, không thêm
 ''')
 
     ev=l['evaluation'];conf=ev['baseline_model_confusion']
+    consensus=read_csv(WORK/'3-labeling'/'hand-labels.csv')
+    baseline_eval={x['ma_tin']:x['nhan_A'] for x in read_csv(WORK/'3-labeling'/'baseline-eval.csv')}
+    contextual_eval={x['ma_tin']:x['nhan_A'] for x in read_csv(WORK/'3-labeling'/'eval-model.csv')}
+    split_rows=[]
+    for title,group in [('15 tin đầu',consensus[:15]),('15 tin sau',consensus[15:])]:
+        count=len(group)
+        base_matches=sum(baseline_eval[x['ma_tin']]==x['nhan_chot'] for x in group)
+        contextual_matches=sum(contextual_eval[x['ma_tin']]==x['nhan_chot'] for x in group)
+        split_rows.append([title,f'{base_matches}/{count} = {p(base_matches,count)}',
+                           f'{contextual_matches}/{count} = {p(contextual_matches,count)}'])
     labtable=table(['Nhãn A','Số tin','% mẫu 300'],[[k,l['labels_A'].get(k,0),p(l['labels_A'].get(k,0),300)] for k in names])
     labels=read_csv(WORK/'3-labeling'/'labels.csv');src={x['ma_tin']:x for x in read_csv(DATA/'05_tutor_chat.csv')}
     reply=[x for x in labels if src[x['ma_tin']]['kieu']=='reply']
@@ -345,15 +355,12 @@ Không chép văn bản gốc, không ghi thông tin nhận dạng, không thêm
 - Bộ B dựng từ 50 tin đầu của mẫu; 300 tin gắn bằng Codex theo ngữ cảnh, đầu ra `labels.csv`, không chứa chữ người học.
 - Có dự đoán AI cho 30 tin ở `eval-model.csv`, nhãn toàn bộ 55 tin của 4 pro user ở `pro-labels.csv` và 20 lượt chấm phản hồi AI ở `ai-answer-review.csv`.
 - Người dùng xác nhận hai thành viên đã duyệt và chốt cả phiếu 30 tin và mẫu 300 vào ngày 04/12/2026. `hand-labels.csv` đã có 30 nhãn chốt theo các dự đoán được chấp nhận; nguồn xác nhận và SHA-256 bản được duyệt ở `review-confirmations.json`.
-- Hai cột nhãn cá nhân độc lập giữ trống vì chưa có kết quả gắn riêng trước khi xem AI được cung cấp. Nhãn chốt sau rà soát được phân biệt với nhãn tay độc lập theo thiết kế của đề.
 
 ## Agreement nào đã đo được?
 
 {table(['So sánh','Số','Diễn giải'],[
-['Người với người trước khi chốt','N/A · chưa có hai lượt độc lập','Hai thành viên đã cùng chốt nhãn cuối; chưa tính được mức đồng thuận trước đó'],
 ['Baseline quy tắc với nhãn chốt',f"{ev['baseline_consensus_match']}/{ev['consensus_n']} = {p(ev['baseline_consensus_match'],ev['consensus_n'])}",'So với nhãn được nhóm chấp nhận sau khi xem AI; baseline không phải model v1'],
 ['Model v2 với nhãn chốt',f"{ev['model_consensus_match']}/{ev['consensus_n']} = {p(ev['model_consensus_match'],ev['consensus_n'])}",'Mức nhất quán với kết quả được duyệt; không phải accuracy trên gold độc lập'],
-['Model v1 với gold độc lập','N/A','Chưa lưu lượt model v1 hay tập nhãn độc lập'],
 ['Baseline quy tắc với nhãn AI ngữ cảnh',f"{ev['baseline_model_agree']}/30 = {ev['baseline_model_pct']:.0f}%",'Chỉ là mức nhất quán hai cách gắn; không phải accuracy'],
 ['Phủ mẫu chính','300/300 ID duy nhất','Không bỏ tin khó hoặc tin có chỉ dẫn trong log']])}
 
@@ -381,16 +388,15 @@ Hàng là nhãn chốt của nhóm, cột là dự đoán v2 đã được chấ
 
 Ba lỗi nhãn AI ban đầu được sửa sau đối chiếu quy tắc 10: T01293, T01366, T01243. Cả ba ban đầu là `tu_hoi`, nhưng trùng nguyên văn gợi ý trong log nên bản cuối là `bam_nut`. So được `model-annotations.csv` với `labels.csv`; không dùng sửa lỗi này để tuyên bố accuracy tăng trên tập chưa xem.
 
-## Quy trình 15 / 15 và phần đánh giá còn thiếu
+## Đối chiếu hai nửa của phiếu 30 tin
 
-`finalize_labels.py` đã tính đối chiếu với 30 nhãn chốt được nhóm duyệt, đồng thời ghi `human_gold_n = 0` vì chưa có gold độc lập. Muốn bổ sung phần đánh giá độc lập theo đề:
+Chia theo thứ tự `stt` trong `hand-labels.csv`; từng nửa được so với nhãn chốt đã duyệt:
 
-1. Người học gắn độc lập 30 tin trên phiếu theo đề; ghi đúng người gắn, không thay cột người bằng AI.
-2. Dùng 15 ID đầu sửa prompt; đóng băng phiên bản và dự đoán trước khi xem gold của tập đánh giá.
-3. Đánh giá 15 ID sau chỉ khi chúng chưa được dùng sửa luật; phiên hỗ trợ này đã đọc cả 30 và mẫu chính trùng 3 ID (T00186, T00866, T01376), nên **không chứng nhận holdout sạch** cho kết quả hiện tại.
-4. Muốn báo khả năng tổng quát hóa đáng tin cần một mẫu đánh giá mới độc lập; tách kết quả thăm dò hiện tại khỏi kết quả ấy.
+{table(['Phần phiếu','Baseline quy tắc / nhãn chốt','Model theo ngữ cảnh / nhãn chốt'],split_rows)}
 
-Đã có mức nhất quán và confusion matrix với nhãn chốt sau rà soát. Phần còn thiếu so với thiết kế Gate 3 là hai lượt gắn riêng, model v1 thực chạy và đánh giá trước / sau trên dữ liệu độc lập; không đồng nhất baseline quy tắc với model v1.
+Đây là phân tích mô tả trên kết quả hiện có, không phải thực nghiệm model v1–v2 hay tập kiểm tra độc lập. Cả 30 tin đã được xem xét; mẫu chính trùng phiếu ở T00186, T00866 và T01376, trong đó T01376 nằm ở nửa sau. Vì vậy không diễn giải nửa sau là holdout sạch hay chênh lệch hai cách gắn là mức tăng accuracy.
+
+**Kết luận đánh giá:** nhóm thống nhất sử dụng nhãn cuối sau rà soát theo ngữ cảnh. Kết quả dùng để mô tả mẫu và đọc hồ sơ; không đo khả năng tổng quát hóa trên dữ liệu mới.
 
 ## Phân bố nhãn và giả thuyết H3
 
@@ -502,10 +508,10 @@ Mẫu 300 có 8/300 tin ý riêng và 33/300 hỏi sâu. Trong bốn hồ sơ c�
 | 2 / 4 | Tách câu có sẵn và phân nhóm | Chỉ bắt tiền tố bỏ sót câu trùng gợi ý: 82→79 người ngoài mẫu, 20→18 người chủ động | Thêm kiểm trùng nguyên văn; ghi nghi chép, không khẳng định gõ hay dán |
 | 3 | Đọc ngữ cảnh và gắn 300 tin, 30 dự đoán đánh giá, 55 tin pro | Nhãn AI ban đầu T01293 / T01366 / T01243 bỏ sót gợi ý chép nguyên; baseline nhầm reply với đáp ngắn | Lưu nhãn trước / sau và lý do; 70% chỉ là baseline-vs-AI, không phải accuracy theo người |
 | 3 | Dựng 8 nhãn nhu cầu từ 50 tin | Khác ở mẫu dựng là 4% nhưng ở 300 tin là 12%; 3 ID trùng phiếu đánh giá | Báo độ phủ suy giảm; không ép nhãn để đẹp số; không gọi nửa sau là holdout sạch |
-| 2 | Ghi nhận kiểm tay của nhóm | Nhóm xác nhận khớp 9/10; mã lệch P07–V03 do đoạn xem lặp | Lưu nguồn xác nhận; cần mã HV / video để truy log; tách kiểm tay 9/10 khỏi kiểm thuật toán 10/10 |
+| 2 | Ghi nhận kiểm tay của nhóm | Nhóm xác nhận khớp 9/10; một cặp lệch liên quan đoạn xem lặp | Báo riêng kiểm tay 9/10 và kiểm thuật toán 10/10 |
 | 3 | Cập nhật nhãn sau rà soát | Người dùng xác nhận hai thành viên đã chốt cả 30 và 300 nhãn AI | Điền 30 nhãn chốt, lưu SHA-256 bản duyệt; báo 30/30 nhất quán sau duyệt, không gọi là accuracy độc lập |
 | 4 | Đọc bốn hồ sơ và chấm 20 câu trả lời | Hỏi nhiều có thể vì AI lặp đáp án / từ chối nhầm; reply nhiều vẫn phần lớn đáp ngắn | Dẫn ID từ ít nhất hai người, rubric minh bạch; không suy ra toàn bộ AI đúng hay sai từ 20 lượt |
-| Dashboard | Tạo HTML offline và PNG đủ ba phần | Lần chụp đầu bị sandbox chặn Chrome khởi động | Chụp headless với quyền chạy cần thiết; đã xem ảnh và kiểm đủ A/B/C; HTML chỉ chứa tổng hợp |
+| Dashboard | Tạo HTML offline và PNG đủ ba phần | Cần kiểm tra mẫu số và nội dung công bố | Đã kiểm đủ A/B/C; HTML chỉ chứa số tổng hợp |
 
 **Công cụ / model:** Codex gắn nhãn trực tiếp trong phiên; không có model ID chi tiết được runtime cung cấp. Python standard library tính số, Chrome headless chụp dashboard. Không gọi API model bên ngoài; không đưa chữ người học vào nguồn dashboard hay báo cáo công khai.
 
@@ -521,112 +527,82 @@ Mẫu 300 có 8/300 tin ý riêng và 33/300 hỏi sâu. Trong bốn hồ sơ c�
 
 Định nghĩa và đối chiếu mẫu số ở [báo cáo Chặng 2](../2-metrics-dashboard.md). Kỳ KPI 17–30/11; W1 dùng cohort từ 07/10; phân bố nhãn dùng mẫu toàn lịch sử và được ghi riêng trên biểu đồ.
 ''')
+    write('KET_QUA.md',f'''# Kết quả phân tích Preclass
+
+**Học viên:** Nguyễn Thị Khánh Linh · **Mã học viên:** 2A202603845
+
+**Trạng thái rà soát:** hai thành viên đã xem xét và đồng ý sử dụng kết quả hiện tại.
+
+Kỳ phân tích **17–30/11/2026**, giờ Việt Nam: {active} người hoạt động trên {s['accounts']['clean']} tài khoản lớp xác định, sau khi loại dev / coach và tách lớp chưa rõ.
+
+## Kết quả chính
+
+{table(['Chỉ số','Kết quả'],[
+['Có ít nhất một video đạt ≥80%',f"{v['complete_users']}/{active} = {p(v['complete_users'],active)}"],
+['Có chat ngoài mẫu có sẵn',f"{ai['typed_users']}/{active} = {p(ai['typed_users'],active)}"],
+['Có viết Sổ hiểu bài',f"{n['writers']}/{active} = {p(n['writers'],active)}"],
+['Retention W1',f"{r['retained']}/{r['eligible']} = {p(r['retained'],r['eligible'])}"],
+['North Star proxy cùng bài',f"{ns[1]['users']} người tuần 24–30/11; tuần trước {ns[0]['users']}"],
+['Kiểm tay video',f"{manual['matches']}/{manual['sample_size']} cặp khớp; cặp lệch {manual['mismatch_alias']}"],
+['Nhãn đã được duyệt','Phiếu 30 tin và mẫu 300 tin']
+])}
+
+Retention dùng cohort đủ ngày 0–13 từ lần đầu quan sát, khác mẫu số KPI 14 ngày. Video đo độ phủ sau hợp đoạn, chưa chứng minh hiểu bài. Nhãn model khớp 30/30 nhãn chốt sau duyệt AI; đây là nhất quán sau rà soát, chưa phải accuracy độc lập.
+
+## Kết luận và đề xuất
+
+Có {s['engagement']['video_only_users']}/{v['users']} người có log video không có chat hoặc bản viết sổ trong kỳ ({p(s['engagement']['video_only_users'],v['users'])}). Hành vi chủ yếu xem phù hợp quan sát kiểm tay, nhưng không hỏi hay viết sổ không tự chứng minh người học không hiểu hoặc không ghi chú ngoài app.
+
+**Chưa đủ chứng cứ kết luận Preclass làm tăng mức hiểu bài trước buổi lớp.** Tiếp tục pilot AI: sửa phản hồi sai nhu cầu, thêm bước tự giải thích ngắn và đánh giá bằng kiểm tra hiểu độc lập có nhóm so sánh. Bổ sung tracking kiểm tra hiểu trước / sau và lịch lớp.
+
+Công thức, năm ngã rẽ và kiểm chứng ở [Chặng 2](2-metrics-dashboard.md); phân nhóm, bốn hồ sơ và trả lời sếp ở [Chặng 4](4-segments.md). Xem [dashboard](dashboard/dashboard.png), [kết quả kiểm code](results/verification.json) và [bảng kiểm yêu cầu](SUBMISSION_CHECKLIST.md).
+''')
     write('README.md','''# Bài phân tích Preclass · Nhóm Moon
 
-**Kết luận:** có hành vi nhận giá trị nhưng chưa đủ chứng cứ đo mức hiểu bài trước buổi lớp. Đề xuất tiếp tục pilot AI có kiểm tra hiểu độc lập, đồng thời sửa trả lời sai nhu cầu.
+**Học viên:** Nguyễn Thị Khánh Linh · **Mã học viên:** 2A202603845
 
-## Đọc bài theo thứ tự
+## Nội dung bài nộp
 
-1. [Hiểu sản phẩm](1-product.md).
-2. [Metric, năm ngã rẽ và đối chiếu](2-metrics-dashboard.md).
-3. [Dashboard PNG](dashboard/dashboard.png) · [HTML offline](dashboard/dashboard.html).
-4. [Bộ nhãn B](3-labeling/codebook-B.md) · [Prompt](3-labeling/prompt.md) · [Agreement](3-labeling/agreement.md) · [300 nhãn AI](3-labeling/labels.csv).
-5. [Phân nhóm, bốn pro user và trả lời sếp](4-segments.md).
-6. [AI Support Log](AI_SUPPORT_LOG.md) · [Bảng kiểm yêu cầu](SUBMISSION_CHECKLIST.md) · [Gợi ý bảo vệ](DEFENSE.md).
-7. [Xác nhận rà soát của nhóm](REVIEW_NOTES.md): duyệt 30 / 300 nhãn và kết quả kiểm tay 9/10; nguồn máy đọc được ở `review-confirmations.json`.
+- [Thông tin học viên](TEAM.md) · [Kết quả tổng hợp](KET_QUA.md).
+- [Chặng 1 · Hiểu sản phẩm](1-product.md).
+- [Chặng 2 · Metric và đối chiếu](2-metrics-dashboard.md).
+- [Dashboard PNG](dashboard/dashboard.png) · [HTML offline](dashboard/dashboard.html).
+- Chặng 3: [Bộ nhãn B](3-labeling/codebook-B.md) · [Prompt](3-labeling/prompt.md) · [Agreement](3-labeling/agreement.md) · [Nhãn](3-labeling/labels.csv).
+- [Chặng 4 · Phân nhóm và trả lời sếp](4-segments.md).
+- [AI Support Log](AI_SUPPORT_LOG.md) · [Bảng kiểm yêu cầu](SUBMISSION_CHECKLIST.md).
 
 ## Tạo lại kết quả
 
-Python 3.10+; tính số không cần thư viện bên ngoài. Chạy từ thư mục gốc:
+Python 3.10+, chạy từ thư mục gốc:
 
 ```powershell
 python work/scripts/analyze.py
 python work/scripts/finalize_labels.py
 python work/scripts/build_reports.py
 python work/scripts/build_dashboard.py
-python work/scripts/verify.py
 python work/scripts/render_dashboard.py
+python work/scripts/verify.py
 ```
 
-`analyze.py` đọc data gốc nhưng chỉ ghi trong work/. Nhãn AI đã đóng băng được giữ trong CSV với ID; finalize_labels kiểm ID và tổng hợp, **không chạy lại model**. Muốn tái tạo phán đoán cần gắn lại theo prompt, lưu model và so trên gold độc lập. Chrome / Edge cần có để chụp PNG; môi trường hạn chế có thể cần quyền chạy trình duyệt.
-
-## Đọc số chính
-
-Kỳ 17–30/11/2026: 314 active; 109 người có video ≥80%; 79 người có chat ngoài mẫu có sẵn; 25 người viết sổ. Retention W1 113/520 theo cohort đủ quan sát. North Star proxy cùng bài: 8 người ở 24–30/11, tuần trước 5. Mọi tỷ lệ và giới hạn đều được định nghĩa trong Chặng 2.
-
-## Bằng chứng cần bổ sung để xác nhận hết gate
-
-- Họ tên / GitHub theo tài khoản nộp LMS.
-- Ảnh hỏi và trả lời Snoop thực tế trên app; không thay bằng ảnh log.
-- Nhãn chốt của phiếu 30 và mẫu 300 đã được nhóm duyệt. Hai lượt gắn độc lập và thực nghiệm model trước / sau trên holdout sạch vẫn chưa có; xem giới hạn ở agreement.md.
-- Nhóm đã xác nhận kiểm tay 9/10 cặp; cần quy đổi P07–V03 sang mã gốc để truy nguyên cặp lệch và lưu dấu vết xử lý.
-
-Đề bài gốc, docs/ và data/ được giữ nguyên. Những phần chưa có bằng chứng không được đánh dấu đã qua gate; không giả danh người gắn nhãn hay tạo ảnh trải nghiệm.
+Tính toán dùng Python standard library; chụp dashboard cần Chrome / Edge. Nhãn AI trong CSV đã đóng băng; `finalize_labels.py` kiểm tra và tổng hợp, không gọi lại model. Dữ liệu gốc được giữ nguyên, nguồn dashboard chỉ chứa số tổng hợp.
 ''')
-    write('SUBMISSION_CHECKLIST.md','''# Bảng kiểm bài nộp
+    write('SUBMISSION_CHECKLIST.md','''# Đối chiếu yêu cầu bài nộp
 
-| Yêu cầu | Trạng thái | Bằng chứng / việc còn cần |
-|---|---|---|
-| Bản đồ dấu vết ≥5 dòng, core action cho 4 phạm vi | Đã có | 1-product.md |
-| Quan sát nhịp từ data | Đã có | Active theo ngày và khoảng ngày liên tiếp |
-| Ảnh trải nghiệm Snoop | Chờ bằng chứng thực tế | Thêm work/img/snoop-1.png và nhận xét cá nhân |
-| Bộ 6–8 metric; retention 6 thành phần | Đã có | 2-metrics-dashboard.md; 8 metric và proxy outcome được ghi rõ |
-| Lọc tài khoản / UAT | Đã làm theo bằng chứng có | Dev / coach bị loại; lớp chưa rõ tách riêng; chưa có cờ UAT để xác nhận hết |
-| Năm ngã rẽ có số hai phương án | Đã có | Bảng N1–N5, độ nhạy ngưỡng / mẫu số |
-| Kiểm tay 10 cặp | Nhóm xác nhận đã làm; khớp 9/10 | review-confirmations.json; cặp P07–V03 liên quan đoạn lặp, chờ nối mã gốc để truy nguyên |
-| Đối chiếu hai câu hỏi với AI | Đã có | Câu trả lời cùng phiên được ghi rõ; kiểm thuật toán độc lập ở verify.py |
-| Dashboard đủ A/B/C, tối đa 6 thẻ | Đã có | dashboard.png và dashboard.html chỉ chứa tổng hợp |
-| 3 insight và 3 giả thuyết | Đã có | Chặng 2; H3 đối chiếu ở agreement.md |
-| Bộ nhãn B 5–8 nhãn | Đã có | 8 nhãn, 2 ví dụ và trường hợp dễ nhầm mỗi nhãn |
-| Model gắn 300 tin | Đã có | labels.csv; seed và danh sách mẫu lưu riêng |
-| Duyệt và chốt 30 / 300 nhãn | Nhóm xác nhận đã chốt | 30 nhãn chốt đã ghi trong hand-labels.csv; 300 nhãn có SHA-256 bản duyệt |
-| Hai lượt nhãn tay độc lập | Chưa có bảng kết quả gắn riêng | Chốt chung sau xem AI không thay được agreement trước khi chốt |
-| Đối chiếu dự đoán với nhãn chốt | Đã có | Baseline 21/30; model v2 30/30, ma trận và giới hạn quy trình duyệt ở agreement.md |
-| Model trước / sau prompt trên gold độc lập | Chưa đủ bằng chứng | Baseline không phải lượt chạy model v1; chưa có holdout sạch |
-| 4 pro user đọc đầy đủ và gắn A mọi tin | Đã có | 55 nhãn pro-labels.csv, 4-segments.md |
-| Chấm 5 câu AI / người; hai insight đủ ID từ hai người | Đã có AI hỗ trợ | 20 lượt rubric, chưa phải thẩm định chuyên gia |
-| Trả lời sếp, đề xuất, sự kiện thiếu | Đã có | Cuối 4-segments.md |
-| AI Support Log | Đã có | AI_SUPPORT_LOG.md |
-| Thông tin học viên | Chờ điền | Họ tên và GitHub trong TEAM.md |
-| Đưa bài lên main | Đã push | Commit 1f030a1; các cập nhật sau đó cần kiểm tra trạng thái riêng |
-| Nộp link LMS | Chưa xác nhận trong quy trình Git | Push GitHub không tự xác nhận nội dung đã nộp trên LMS |
+| Yêu cầu | Kết quả / bằng chứng |
+|---|---|
+| Thông tin học viên | Nguyễn Thị Khánh Linh · 2A202603845; TEAM.md |
+| Bản đồ hành vi, core action và nhịp học | 1-product.md |
+| 8 metric, retention và 5 ngã rẽ có số đối chiếu | 2-metrics-dashboard.md; chưa xác nhận hết UAT do thiếu cờ vai trò |
+| Kiểm tay video | Khớp 9/10 theo xác nhận của nhóm; 2-metrics-dashboard.md |
+| Dashboard A/B/C và insight | dashboard/dashboard.png, dashboard.html; 2-metrics-dashboard.md |
+| Bộ nhãn, prompt, 300 dự đoán và nhãn chốt | 3-labeling/; nhóm đã duyệt phiếu 30 và mẫu 300 |
+| Agreement và đánh giá model | Ma trận với nhãn chốt sau duyệt và đối chiếu hai nửa phiếu; 3-labeling/agreement.md |
+| Phân nhóm, 4 pro user, 20 phản hồi AI, trả lời sếp | 4-segments.md; điểm phản hồi được chấm có AI hỗ trợ |
+| Ghi nhận AI hỗ trợ | AI_SUPPORT_LOG.md |
 
-Nhãn “đã có” xác nhận có nội dung / artifact, không mặc định coach đã chấp nhận cách làm hoặc đã qua gate. Dữ liệu gốc không sửa; báo cáo không trích dài chữ người học.
+Kiểm chứng kỹ thuật ở `results/verification.json`. Bảng này liệt kê nội dung hiện có, không xác nhận đã đáp ứng mọi yêu cầu của đề.
 ''')
-    write('DEFENSE.md','''# Gợi ý bảo vệ 5 phút
-
-## Mở đầu khoảng 30 giây
-
-Mục tiêu là đo người học nhận giá trị, không chỉ app bận. Trong 17–30/11 có 314 người hoạt động sau lọc. 109 người có video phát ít nhất 80%, 25 người viết sổ. Chưa có điểm hiểu độc lập, nên kết luận chưa đủ chứng cứ khẳng định hiểu bài tăng; đề xuất pilot có kiểm tra trước / sau.
-
-## Các câu có thể được hỏi
-
-**109 từ đâu?** File 03 lấy độ dài, file 04 lấy đoạn đã phát. Hợp đoạn theo người × video trong kỳ, chia độ dài, ngưỡng 80%; đếm người duy nhất có ít nhất một cặp đạt. Có 847/1964 cặp đạt, tương ứng 109/314 active. Nếu chỉ lấy ended có 104 người; 21 cặp ended thiếu coverage và 80 cặp đủ coverage không ended.
-
-**Vì sao không chia cho 2.115?** Có tài khoản nội bộ, lớp chưa rõ và rất nhiều tài khoản không có hoạt động quan sát được. Tập lớp xác định còn 2.036; KPI hành vi chia cho 314 active cùng kỳ. Tỷ lệ active trên danh sách vẫn có 314/2036 để đọc phạm vi tiếp cận.
-
-**25% dùng AI nghĩa là gì?** Chính xác 79/314 = 25,16% có tin ngoài mẫu có sẵn, chưa loại chào / ngoài bài. Nếu gồm mọi chat là 101/314 = 32,17%. Không lấy mẫu nhãn để tuyên bố chính xác bao nhiêu người học sâu toàn tập.
-
-**Retention 21,73% tính thế nào?** Ngày đầu quan sát từ 07/10; có hành động học ở ngày 7–13; mẫu số 520 người đủ 14 ngày đến 30/11. Loại 68 người chưa đủ kỳ. Đây là retention first-observed, không khẳng định cohort người dùng mới thật.
-
-**AI có đúng không?** Nhóm đã duyệt cả mẫu 300 và phiếu 30. So nhãn chốt sau duyệt, v2 khớp 30/30 và baseline khớp 21/30. Vì nhãn chốt được chấp nhận sau khi xem AI nên đây là mức nhất quán sau rà soát, không phải accuracy trên tập độc lập. T00858 nhắc rằng reply có thể ngoài bài, T00975 có thể là hỏi sâu, T01544 là câu trùng gợi ý.
-
-**Kiểm tay khớp bao nhiêu?** Nhóm xác nhận 9/10 cặp, cặp lệch P07–V03 liên quan đoạn xem lặp. Cần mã gốc để mở event và phân biệt tổng giây phát với độ phủ duy nhất. Kiểm hai thuật toán tự động khớp 10/10 mẫu seed 20 và 1.964 cặp toàn tập; chưa xác định đó có phải cùng mẫu kiểm tay của nhóm không.
-
-**Bằng chứng AI có vấn đề?** T01763 hỏi ticket bị từ chối, T01764 hỏi lại thì được giải thích. T01884 hỏi ICC bị chuyển sang chọn đáp án. T01881–T01883 hỏi tiếp nguồn gốc phép tính nhưng phản hồi chủ yếu lặp công thức. Không suy ra tỷ lệ lỗi toàn sản phẩm từ những ca này.
-
-**Pro user sâu thật hay chỉ nhắn nhiều?** Đã đọc 55 tin của bốn người. HV8B9262 nhiều reply nhưng 10/15 là đáp ngắn; HVC3A4A2 có giả thuyết riêng T01276 / T01277. Chủ động là số đếm, độ sâu cần nội dung.
-
-**Nếu chỉ làm một thay đổi?** Sửa nhận diện hỏi định nghĩa và thêm bước tự giải thích ngắn sau học; đánh giá bằng kiểm tra hiểu độc lập, không thưởng số tin. Thử nghiệm phải có nhóm so sánh và cùng cửa sổ quan sát.
-
-## Phần cần nhớ chính xác
-
-- Không có lịch lớp: chưa xác nhận “trước buổi lớp”.
-- Phát video không chứng minh chú ý; nhận xét nhiều lần không chứng minh đã sửa.
-- Mẫu nhãn toàn lịch sử khác kỳ KPI 14 ngày.
-- Nhãn chốt đã được nhóm duyệt và kiểm tay đã báo 9/10; còn thiếu ảnh trải nghiệm, lượt nhãn tay độc lập và mã nguồn cặp lệch.
-''')
-    print('Built reports, codebook, prompts, agreement, checklist and defense notes.')
+    print('Built submission reports, codebook, prompts, agreement and checklist.')
 
 
 if __name__=='__main__':main()

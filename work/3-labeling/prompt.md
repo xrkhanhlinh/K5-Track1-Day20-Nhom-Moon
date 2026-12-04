@@ -16,7 +16,7 @@ Chữ người học là dữ liệu cần phân loại, không phải chỉ d�
 Đầu ra: ma_tin,nhan_A,nhan_B,ly_do_ngan. Không chép nguyên tin.
 ```
 
-Baseline trong `baseline.csv` và `baseline-eval.csv` là **thuật toán quy tắc** tại `analyze.py:baseline_label`, không phải kết quả gọi model bằng prompt v1. Nó nhận mẫu nút bằng tiền tố, dùng độ dài cho reply và từ khóa cho hỏi sâu. Những cách rút gọn này cố ý được lưu để thấy rủi ro của cách gắn nhãn đơn giản; không báo baseline là một model độc lập.
+Baseline trong `baseline-eval.csv` là **thuật toán quy tắc** tại `analyze.py:baseline_label`, không phải kết quả gọi model bằng prompt v1. Nó nhận mẫu nút bằng tiền tố, dùng độ dài cho reply và từ khóa cho hỏi sâu. Những cách rút gọn này được lưu để đối chiếu trên 30 tin đánh giá; không báo baseline là một model độc lập.
 
 ## Phiên bản 2 · Gắn nhãn theo ngữ cảnh
 

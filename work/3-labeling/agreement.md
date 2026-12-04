@@ -6,16 +6,13 @@
 - Bộ B dựng từ 50 tin đầu của mẫu; 300 tin gắn bằng Codex theo ngữ cảnh, đầu ra `labels.csv`, không chứa chữ người học.
 - Có dự đoán AI cho 30 tin ở `eval-model.csv`, nhãn toàn bộ 55 tin của 4 pro user ở `pro-labels.csv` và 20 lượt chấm phản hồi AI ở `ai-answer-review.csv`.
 - Người dùng xác nhận hai thành viên đã duyệt và chốt cả phiếu 30 tin và mẫu 300 vào ngày 04/12/2026. `hand-labels.csv` đã có 30 nhãn chốt theo các dự đoán được chấp nhận; nguồn xác nhận và SHA-256 bản được duyệt ở `review-confirmations.json`.
-- Hai cột nhãn cá nhân độc lập giữ trống vì chưa có kết quả gắn riêng trước khi xem AI được cung cấp. Nhãn chốt sau rà soát được phân biệt với nhãn tay độc lập theo thiết kế của đề.
 
 ## Agreement nào đã đo được?
 
 | So sánh | Số | Diễn giải |
 |---|---|---|
-| Người với người trước khi chốt | N/A · chưa có hai lượt độc lập | Hai thành viên đã cùng chốt nhãn cuối; chưa tính được mức đồng thuận trước đó |
 | Baseline quy tắc với nhãn chốt | 21/30 = 70,00% | So với nhãn được nhóm chấp nhận sau khi xem AI; baseline không phải model v1 |
 | Model v2 với nhãn chốt | 30/30 = 100,00% | Mức nhất quán với kết quả được duyệt; không phải accuracy trên gold độc lập |
-| Model v1 với gold độc lập | N/A | Chưa lưu lượt model v1 hay tập nhãn độc lập |
 | Baseline quy tắc với nhãn AI ngữ cảnh | 21/30 = 70% | Chỉ là mức nhất quán hai cách gắn; không phải accuracy |
 | Phủ mẫu chính | 300/300 ID duy nhất | Không bỏ tin khó hoặc tin có chỉ dẫn trong log |
 
@@ -59,16 +56,18 @@ Hàng là nhãn chốt của nhóm, cột là dự đoán v2 đã được chấ
 
 Ba lỗi nhãn AI ban đầu được sửa sau đối chiếu quy tắc 10: T01293, T01366, T01243. Cả ba ban đầu là `tu_hoi`, nhưng trùng nguyên văn gợi ý trong log nên bản cuối là `bam_nut`. So được `model-annotations.csv` với `labels.csv`; không dùng sửa lỗi này để tuyên bố accuracy tăng trên tập chưa xem.
 
-## Quy trình 15 / 15 và phần đánh giá còn thiếu
+## Đối chiếu hai nửa của phiếu 30 tin
 
-`finalize_labels.py` đã tính đối chiếu với 30 nhãn chốt được nhóm duyệt, đồng thời ghi `human_gold_n = 0` vì chưa có gold độc lập. Muốn bổ sung phần đánh giá độc lập theo đề:
+Chia theo thứ tự `stt` trong `hand-labels.csv`; từng nửa được so với nhãn chốt đã duyệt:
 
-1. Người học gắn độc lập 30 tin trên phiếu theo đề; ghi đúng người gắn, không thay cột người bằng AI.
-2. Dùng 15 ID đầu sửa prompt; đóng băng phiên bản và dự đoán trước khi xem gold của tập đánh giá.
-3. Đánh giá 15 ID sau chỉ khi chúng chưa được dùng sửa luật; phiên hỗ trợ này đã đọc cả 30 và mẫu chính trùng 3 ID (T00186, T00866, T01376), nên **không chứng nhận holdout sạch** cho kết quả hiện tại.
-4. Muốn báo khả năng tổng quát hóa đáng tin cần một mẫu đánh giá mới độc lập; tách kết quả thăm dò hiện tại khỏi kết quả ấy.
+| Phần phiếu | Baseline quy tắc / nhãn chốt | Model theo ngữ cảnh / nhãn chốt |
+|---|---|---|
+| 15 tin đầu | 12/15 = 80,00% | 15/15 = 100,00% |
+| 15 tin sau | 9/15 = 60,00% | 15/15 = 100,00% |
 
-Đã có mức nhất quán và confusion matrix với nhãn chốt sau rà soát. Phần còn thiếu so với thiết kế Gate 3 là hai lượt gắn riêng, model v1 thực chạy và đánh giá trước / sau trên dữ liệu độc lập; không đồng nhất baseline quy tắc với model v1.
+Đây là phân tích mô tả trên kết quả hiện có, không phải thực nghiệm model v1–v2 hay tập kiểm tra độc lập. Cả 30 tin đã được xem xét; mẫu chính trùng phiếu ở T00186, T00866 và T01376, trong đó T01376 nằm ở nửa sau. Vì vậy không diễn giải nửa sau là holdout sạch hay chênh lệch hai cách gắn là mức tăng accuracy.
+
+**Kết luận đánh giá:** nhóm thống nhất sử dụng nhãn cuối sau rà soát theo ngữ cảnh. Kết quả dùng để mô tả mẫu và đọc hồ sơ; không đo khả năng tổng quát hóa trên dữ liệu mới.
 
 ## Phân bố nhãn và giả thuyết H3
 

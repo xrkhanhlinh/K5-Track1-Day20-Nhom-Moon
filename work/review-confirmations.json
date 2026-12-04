@@ -29,5 +29,17 @@
     "mapping_status": "Awaiting source IDs; do not infer a mapping from the alias.",
     "same_as_generated_random_sample": null,
     "resolution_status": "Reported discrepancy recorded; original events not yet traced for this alias."
+  },
+  "submission_review": {
+    "date": "2026-12-05",
+    "source": "User confirmation in this conversation",
+    "reviewers": "User and their friend",
+    "decision": "Accept current results and finalize the submission text",
+    "scope": [
+      "analysis reports",
+      "reviewed labels",
+      "product recommendations"
+    ],
+    "independent_blind_annotation_claimed": false
   }
 }

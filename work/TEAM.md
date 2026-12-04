@@ -10,6 +10,10 @@
 | Gắn nhãn | Bộ nhãn; dự đoán AI; đánh giá khi có nhãn người | `3-labeling/` |
 | Phân nhóm và đề xuất | Đọc bốn hồ sơ; tổng hợp bằng chứng | `4-segments.md` |
 
-**Thông tin học viên:** điền họ tên và GitHub theo tài khoản nộp LMS trước khi nộp.
+**Học viên:** Nguyễn Thị Khánh Linh
 
-**Công cụ hỗ trợ:** Codex đọc log, gắn nhãn AI, viết và kiểm code. Các nhãn AI được lưu riêng; không điền thay cột nhãn người. Bảng phân công mô tả phạm vi công việc và đầu ra cần bảo vệ.
+**Mã học viên:** 2A202603845
+
+**Rà soát bài nộp:** hai thành viên đã cùng xem xét và đồng ý với kết quả phân tích, nhãn chốt và đề xuất sản phẩm. Xác nhận được lưu trong `review-confirmations.json`.
+
+**Công cụ hỗ trợ:** Codex đọc log, gắn nhãn AI, viết và kiểm code. Các nhãn AI được lưu riêng; không điền thay cột nhãn người.

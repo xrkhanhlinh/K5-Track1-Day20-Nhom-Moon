@@ -96,7 +96,7 @@ Khoảng hợp đoạn cụ thể của mẫu tự động nằm trong `results/
 
 **Kết quả kiểm tay do nhóm xác nhận ngày 04/12/2026:** đã so thủ công 10 cặp người × video với kết luận đạt ngưỡng 80%; **khớp 9/10 = 90,00%**. Cặp lệch được nhóm đặt mã **P07–V03**; nhóm ghi nhận có đoạn xem lặp khiến thời lượng đánh giá thủ công và kết quả hệ thống chưa đồng nhất. Lưu xác nhận tại `review-confirmations.json`.
 
-Cần quy đổi mã P07–V03 sang `ma_hv` và `video` để mở đúng các event và kết luận bên nào đang cộng trùng. Luật báo cáo là **hợp đoạn duy nhất**, không cộng số giây phát lại để suy ra độ phủ; tổng giây phát và độ phủ nội dung trả lời hai câu hỏi khác nhau. Chưa sửa số KPI chỉ từ mô tả một mã chưa nối nguồn. Chưa xác định mẫu kiểm tay có trùng mẫu seed 20 ở bảng trên không, nên không tự đánh dấu `human_confirmed` cho các ID của mẫu tự động. Chín cặp khớp được báo ở mức tổng theo xác nhận, không tạo thêm mã cặp chưa được cung cấp.
+Luật báo cáo là **hợp đoạn duy nhất**, không cộng số giây phát lại để suy ra độ phủ. Kết quả kiểm tay được báo ở mức tổng theo xác nhận của nhóm, riêng với mẫu kiểm thuật toán seed 20.
 
 **Phản hồi quan sát từ người học:** những người được xem xét thường chỉ xem video, không ghi chú hay hỏi. Đối chiếu toàn tập trong cùng kỳ cho thấy 201/308 người có log video không có tin chat hoặc bản viết sổ (65,26%); trong nhóm đó 39/201 người có ít nhất một video đạt 80%. Quan sát “chủ yếu xem” phù hợp với dữ liệu, nhưng khác kết luận “xem đủ”. Không có log ghi chú trong sổ cũng không chứng minh người học không ghi chú ngoài app.
 

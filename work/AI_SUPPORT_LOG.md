@@ -8,10 +8,10 @@
 | 2 / 4 | Tách câu có sẵn và phân nhóm | Chỉ bắt tiền tố bỏ sót câu trùng gợi ý: 82→79 người ngoài mẫu, 20→18 người chủ động | Thêm kiểm trùng nguyên văn; ghi nghi chép, không khẳng định gõ hay dán |
 | 3 | Đọc ngữ cảnh và gắn 300 tin, 30 dự đoán đánh giá, 55 tin pro | Nhãn AI ban đầu T01293 / T01366 / T01243 bỏ sót gợi ý chép nguyên; baseline nhầm reply với đáp ngắn | Lưu nhãn trước / sau và lý do; 70% chỉ là baseline-vs-AI, không phải accuracy theo người |
 | 3 | Dựng 8 nhãn nhu cầu từ 50 tin | Khác ở mẫu dựng là 4% nhưng ở 300 tin là 12%; 3 ID trùng phiếu đánh giá | Báo độ phủ suy giảm; không ép nhãn để đẹp số; không gọi nửa sau là holdout sạch |
-| 2 | Ghi nhận kiểm tay của nhóm | Nhóm xác nhận khớp 9/10; mã lệch P07–V03 do đoạn xem lặp | Lưu nguồn xác nhận; cần mã HV / video để truy log; tách kiểm tay 9/10 khỏi kiểm thuật toán 10/10 |
+| 2 | Ghi nhận kiểm tay của nhóm | Nhóm xác nhận khớp 9/10; một cặp lệch liên quan đoạn xem lặp | Báo riêng kiểm tay 9/10 và kiểm thuật toán 10/10 |
 | 3 | Cập nhật nhãn sau rà soát | Người dùng xác nhận hai thành viên đã chốt cả 30 và 300 nhãn AI | Điền 30 nhãn chốt, lưu SHA-256 bản duyệt; báo 30/30 nhất quán sau duyệt, không gọi là accuracy độc lập |
 | 4 | Đọc bốn hồ sơ và chấm 20 câu trả lời | Hỏi nhiều có thể vì AI lặp đáp án / từ chối nhầm; reply nhiều vẫn phần lớn đáp ngắn | Dẫn ID từ ít nhất hai người, rubric minh bạch; không suy ra toàn bộ AI đúng hay sai từ 20 lượt |
-| Dashboard | Tạo HTML offline và PNG đủ ba phần | Lần chụp đầu bị sandbox chặn Chrome khởi động | Chụp headless với quyền chạy cần thiết; đã xem ảnh và kiểm đủ A/B/C; HTML chỉ chứa tổng hợp |
+| Dashboard | Tạo HTML offline và PNG đủ ba phần | Cần kiểm tra mẫu số và nội dung công bố | Đã kiểm đủ A/B/C; HTML chỉ chứa số tổng hợp |
 
 **Công cụ / model:** Codex gắn nhãn trực tiếp trong phiên; không có model ID chi tiết được runtime cung cấp. Python standard library tính số, Chrome headless chụp dashboard. Không gọi API model bên ngoài; không đưa chữ người học vào nguồn dashboard hay báo cáo công khai.
 

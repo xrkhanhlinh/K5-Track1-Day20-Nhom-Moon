@@ -224,8 +224,6 @@ def main():
                          'typed_users': len(ids & typed_users), 'typed_messages': sum(r['typed_messages'] for r in members),
                          'replies': sum(r['replies'] for r in members), 'writers': len(ids & writers),
                          'entry_count': sum(r['entries'] for r in members)})
-    pro_candidates = [r for r in features if r['segment'] == 'Học chủ động']
-    save_json(OUT / 'pro_candidates.json', sorted(pro_candidates, key=lambda r: (-r['active_days'], -r['entries'], -r['typed_messages'], r['ma_hv'])))
     # Historical activation: 7 calendar days, each interval clipped to that horizon.
     history_activity = {u: sorted(d for d in ds if HISTORY <= d <= END) for u, ds in activity.items()}
     history_activity = {u: ds for u, ds in history_activity.items() if ds}
@@ -312,8 +310,6 @@ def main():
     sample_ids = [r['ma_tin'] for r in sample]
     write_csv(WORK/'3-labeling'/'sample-300.csv', [{'stt': i+1, 'ma_tin': r['ma_tin']} for i,r in enumerate(sample)], ['stt','ma_tin'])
     write_csv(WORK/'3-labeling'/'sample-50.csv', [{'stt': i+1, 'ma_tin': r['ma_tin']} for i,r in enumerate(sample[:50])], ['stt','ma_tin'])
-    baseline = [{'ma_tin': r['ma_tin'], 'nhan_A': baseline_label(r)} for r in sample]
-    write_csv(WORK/'3-labeling'/'baseline.csv', baseline, ['ma_tin','nhan_A'])
     hand_ids = [r['ma_tin'] for r in read_csv(DATA/'hand_label_sheet.csv')]
     write_csv(WORK/'3-labeling'/'baseline-eval.csv', [{'ma_tin':r['ma_tin'],'nhan_A':baseline_label(r)} for r in chats if r['ma_tin'] in hand_ids],['ma_tin','nhan_A'])
     # Disjoint hypothesis comparisons, all measured inside the same window.
@@ -391,8 +387,6 @@ def main():
     save_json(OUT/'learner-features.json',features)
     save_json(OUT/'video-pairs.json',pairs)
     save_json(OUT/'dashboard-data.json',{'summary':summary,'daily':daily,'reach':reach,'coverage':coverage_dist,'ai_heatmap':ai_heatmap,'cohorts':cohorts})
-    for name,rows in [('daily',daily),('reach',reach),('coverage',coverage_dist),('cohorts',cohorts),('segments',segments),('cleaning',variants),('hypotheses',comparisons),('classes',class_summary)]:
-        if rows: write_csv(OUT/f'{name}.csv',rows,list(rows[0]))
     # Random audit, including failures without hand-picking outcomes.
     audit = random.Random(SEED).sample(valid_pairs,10)
     write_csv(OUT/'video-audit.csv',[{**{k:r[k] for k in ['ma_hv','video','length','events','opens','ended','watched','coverage','complete']},

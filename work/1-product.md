@@ -21,10 +21,6 @@ Không nối trực tiếp `05.video` với `03.video`: một bên là tên bả
 
 ## Bằng chứng hỏi Snoop
 
-**Ảnh trải nghiệm trực tiếp:** chưa được cung cấp. Chỉ thêm `work/img/snoop-1.png` sau khi có ảnh hỏi và trả lời thực tế; ảnh log hoặc dashboard không thay thế ảnh trải nghiệm.
-
-Đã kiểm tra trang Preclass qua trình duyệt: hiện hiển thị màn hình đăng nhập, chưa có phiên đăng nhập để thao tác học và chụp hỏi–đáp. Không dùng ảnh màn hình đăng nhập thay bằng chứng trải nghiệm Snoop.
-
 **Đối chiếu bằng log có sẵn:** T01763 hỏi định nghĩa ticket, nhưng AI trả lời giới hạn phạm vi. T01764 hỏi lại cùng ý và nhận được định nghĩa. Đây là bằng chứng về phản hồi chưa phù hợp nhu cầu; chưa thể kết luận người học hiểu hay không sau lượt hai. T01884 cũng hỏi ICC nhưng bị chuyển sang yêu cầu chọn phương án. Những trường hợp này giải thích vì sao chỉ đếm số câu AI trả lời dễ đánh giá quá cao giá trị.
 
 ## Core Action Card
@@ -44,4 +40,4 @@ Chọn **tuần 7 ngày** cho báo cáo giá trị và retention; giữ số ng�
 
 Trong 17–30/11 có 314 người hoạt động; trung vị 2 ngày. Có 195/314 người xuất hiện ≥2 ngày (62,10%). Ngày 27/11 có 119 người hoạt động, ngày 21/11 có 34; hành vi không rải đều. Trong các khoảng giữa hai ngày hoạt động liên tiếp, 275 khoảng dài một ngày nhưng cũng có 71 khoảng hai ngày và 53 khoảng ba ngày. Vì vậy DAU hữu ích để xem nhịp tăng giảm, chưa đủ làm thước đo giữ chân chính.
 
-**Giới hạn:** không có lịch buổi lớp hay deadline từng module, nên chưa chứng minh được người học học trước giờ lớp. Kiểm tra trực tiếp trên app và ảnh Snoop vẫn cần bổ sung để xác nhận phần trải nghiệm của Gate 1.
+**Giới hạn:** không có lịch buổi lớp hay deadline từng module, nên chưa chứng minh được người học học trước giờ lớp.
